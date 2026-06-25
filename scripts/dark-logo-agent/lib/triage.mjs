@@ -74,10 +74,13 @@ export function isBrokenOnDark(svg) {
   const rgbs = colors.map((c) => parseSvgColor(c.trim().toLowerCase())).filter(Boolean);
   if (!rgbs.length && !usesCurrent) return true; // no detectable color -> suspicious
   if (usesCurrent && !rgbs.length) return true;  // currentColor -> renders dark by default
-  const lin = (v) => { const s = v / 255; return s <= 0.03928 ? s / 12.92 : Math.pow((s + 0.055) / 1.055, 2.4); };
-  const L = ({ r, g, b }) => 0.2126 * lin(r) + 0.7152 * lin(g) + 0.0722 * lin(b);
-  const bright = rgbs.filter((c) => L(c) >= 0.18);
-  const dark = rgbs.filter((c) => L(c) < 0.18);
-  if (bright.length || !dark.length) return false; // has a non-dark color -> fine on dark
-  return true; // all dark, but transform couldn't fix it (multi-tone / defs-hidden) -> broken
+
+  // Visibility on a near-black background tracks the BRIGHTEST CHANNEL, not weighted
+  // luminance. Saturated blue/purple/red are vivid on dark even though their relative
+  // luminance is low (luminance weights blue at only 7%). So a color is "visible on dark"
+  // if any RGB channel is bright enough — regardless of saturation. A logo is broken only
+  // when NO color clears that bar (i.e., everything is near-black / dark grey).
+  const VISIBLE_CHANNEL = 110;
+  const hasVisibleColor = rgbs.some((c) => Math.max(c.r, c.g, c.b) >= VISIBLE_CHANNEL);
+  return !hasVisibleColor;
 }

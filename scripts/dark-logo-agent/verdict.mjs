@@ -171,16 +171,9 @@ async function judge(slug) {
   const entry = discovery[slug] || { candidates: [] };
   const files = (entry.candidates || []).filter((c) => c.file).map((c) => c.file);
 
-  // No candidate to choose from -> it's broken with nothing to swap in. That's a
-  // manual-art case by definition; skip the (wasted) vision calls.
-  if (!files.length) {
-    return {
-      slug, candidates: [], verdict: "needs_manual", chosen_candidate_file: "",
-      unanimous: true, needs_review: false, vote_tally: { needs_manual: VOTES },
-      reasons: ["broken on dark; no Brandfetch candidate to evaluate"],
-    };
-  }
-
+  // Even with no candidate, still run vision on the current asset: it confirms whether
+  // the logo is genuinely illegible (needs_manual) or actually fine on dark (keep_light).
+  // The panel just shows the current asset in that case.
   const pngPath = renderPanel(slug, files);
   const data = readFileSync(pngPath).toString("base64");
 

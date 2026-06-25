@@ -1,132 +1,12 @@
 {
   "items": [
     {
-      "slug": "perplexityai",
-      "brandDomain": "perplexity.ai"
-    },
-    {
-      "slug": "exa",
-      "brandDomain": "exa.ai"
-    },
-    {
-      "slug": "peopledatalabs",
-      "brandDomain": "peopledatalabs.com"
-    },
-    {
-      "slug": "linkedin",
-      "brandDomain": "linkedin.com"
-    },
-    {
-      "slug": "dropbox",
-      "brandDomain": "dropbox.com"
-    },
-    {
-      "slug": "listennotes",
-      "brandDomain": "listennotes.com"
-    },
-    {
       "slug": "bolna",
       "brandDomain": "bolna.ai"
     },
     {
-      "slug": "dropbox_sign",
-      "brandDomain": "sign.dropbox.com"
-    },
-    {
-      "slug": "screenshotone",
-      "brandDomain": "screenshotone.com"
-    },
-    {
-      "slug": "ynab",
-      "brandDomain": "ynab.com"
-    },
-    {
-      "slug": "aryn",
-      "brandDomain": "aryn.ai"
-    },
-    {
-      "slug": "backendless",
-      "brandDomain": "backendless.com"
-    },
-    {
-      "slug": "bigmailer",
-      "brandDomain": "bigmailer.io"
-    },
-    {
-      "slug": "breathehr",
-      "brandDomain": "breathehr.com"
-    },
-    {
-      "slug": "canny",
-      "brandDomain": "canny.io"
-    },
-    {
-      "slug": "corrently",
-      "brandDomain": "console.corrently.io"
-    },
-    {
-      "slug": "cults",
-      "brandDomain": "cults3d.com"
-    },
-    {
       "slug": "currencyscoop",
       "brandDomain": "currencybeacon.com"
-    },
-    {
-      "slug": "docsumo",
-      "brandDomain": "docsumo.com"
-    },
-    {
-      "slug": "dotsimple",
-      "brandDomain": "dotsimple.io"
-    },
-    {
-      "slug": "emailoctopus",
-      "brandDomain": "emailoctopus.com"
-    },
-    {
-      "slug": "extracta_ai",
-      "brandDomain": "extracta.ai"
-    },
-    {
-      "slug": "finerworks",
-      "brandDomain": "finerworks.com"
-    },
-    {
-      "slug": "fixer",
-      "brandDomain": "fixer.io"
-    },
-    {
-      "slug": "fixer_io",
-      "brandDomain": "fixer.io"
-    },
-    {
-      "slug": "gan_ai",
-      "brandDomain": "gan.ai"
-    },
-    {
-      "slug": "genderapi_io",
-      "brandDomain": "genderapi.io"
-    },
-    {
-      "slug": "geoapify",
-      "brandDomain": "geoapify.com"
-    },
-    {
-      "slug": "hostinger",
-      "brandDomain": "hostinger.com"
-    },
-    {
-      "slug": "influxdb_cloud",
-      "brandDomain": "cloud2.influxdata.com"
-    },
-    {
-      "slug": "knack",
-      "brandDomain": "knack.com"
-    },
-    {
-      "slug": "lusha",
-      "brandDomain": "lusha.com"
     },
     {
       "slug": "mailercloud",
@@ -137,26 +17,6 @@
       "brandDomain": "mails.so"
     },
     {
-      "slug": "metaphor",
-      "brandDomain": "metaphor.systems"
-    },
-    {
-      "slug": "moneybird",
-      "brandDomain": "moneybird.com"
-    },
-    {
-      "slug": "msg91",
-      "brandDomain": "control.msg91.com"
-    },
-    {
-      "slug": "neo4j",
-      "brandDomain": "neo4j.com"
-    },
-    {
-      "slug": "niftyimages",
-      "brandDomain": "niftyimages.com"
-    },
-    {
       "slug": "openrouter",
       "brandDomain": "openrouter.ai"
     },
@@ -165,60 +25,8 @@
       "brandDomain": "phantombuster.com"
     },
     {
-      "slug": "pilvio",
-      "brandDomain": "pilvio.com"
-    },
-    {
-      "slug": "pipeline_crm",
-      "brandDomain": "pipelinecrm.com"
-    },
-    {
       "slug": "pylon_mcp",
       "brandDomain": "usepylon.com"
-    },
-    {
-      "slug": "raisely",
-      "brandDomain": "raisely.com"
-    },
-    {
-      "slug": "remarkety",
-      "brandDomain": "remarkety.com"
-    },
-    {
-      "slug": "retently",
-      "brandDomain": "retently.com"
-    },
-    {
-      "slug": "ritekit",
-      "brandDomain": "ritekit.com"
-    },
-    {
-      "slug": "salesflare",
-      "brandDomain": "salesflare.com"
-    },
-    {
-      "slug": "sap_successfactors",
-      "brandDomain": "sap.com"
-    },
-    {
-      "slug": "sendspark",
-      "brandDomain": "sendspark.com"
-    },
-    {
-      "slug": "sms_alert",
-      "brandDomain": "smsalert.co.in"
-    },
-    {
-      "slug": "starton",
-      "brandDomain": "starton.com"
-    },
-    {
-      "slug": "timelinesai",
-      "brandDomain": "timelines.ai"
-    },
-    {
-      "slug": "tomtom",
-      "brandDomain": "developer.tomtom.com"
     }
   ]
 }

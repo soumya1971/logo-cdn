@@ -22,6 +22,11 @@ const frame = (label, content) =>
   `<div class="frame"><div class="cap">${label}</div><div class="art"><template>${content}</template></div></div>`;
 
 // A. Fixes applied — before (light, broken on dark) vs after (written dark variant)
+const fixReason = (slug) => {
+  const r = verdicts[slug];
+  if (r?.verdict === "use_candidate" && r.reasons?.[0]) return r.reasons[0];
+  return "Illegible on dark — replaced with the brand's own published white (light-ink) logo, which the serve-time auto-flip can't produce for this asset.";
+};
 const fixes = Object.keys(approved).map((slug) => `
   <div class="card">
     <div class="meta"><span class="slug">${slug}</span><span class="dom">${inv[slug]?.brandDomain || ""}</span></div>
@@ -30,7 +35,7 @@ const fixes = Object.keys(approved).map((slug) => `
       <div class="arrow">→</div>
       ${frame("AFTER — agent's dark variant", svg(darkAssetPath(slug)))}
     </div>
-    <div class="why">${reasonOf(slug)}</div>
+    <div class="why">${fixReason(slug)}</div>
   </div>`).join("");
 
 // B. Judgment calls — kept the brand mark even though a white candidate existed
@@ -52,8 +57,10 @@ const kept = keptSlugs.map((slug) => {
   </div>`;
 }).join("");
 
-// C. Flagged for manual art
-const manualSlugs = [...new Set([...Object.values(verdicts).filter((v) => v.verdict === "needs_manual").map((v) => v.slug), "data247"])];
+// C. Flagged for manual art (a shipped fix is never also "manual")
+const approvedSet = new Set(Object.keys(approved));
+const manualSlugs = [...new Set(Object.values(verdicts).filter((v) => v.verdict === "needs_manual").map((v) => v.slug))]
+  .filter((s) => !approvedSet.has(s));
 const manual = manualSlugs.map((slug) =>
   `<div class="mcard">${frame(slug, svg(lightAssetPath(slug)))}<div class="mdom">${inv[slug]?.brandDomain || ""}</div></div>`
 ).join("");
@@ -98,8 +105,7 @@ const html = `<!doctype html><html><head><meta charset="utf-8"><title>Dark-mode 
   <h2>Fixes applied — was illegible on dark, now legible</h2>
   ${fixes}
 
-  <h2>Judgment calls — kept the brand mark over a higher-contrast white swap</h2>
-  ${kept}
+  ${keptSlugs.length ? `<h2>Judgment calls — kept the brand mark over a higher-contrast white swap</h2>${kept}` : ""}
 
   <h2>Flagged for designer (manual art needed)</h2>
   <div class="mgrid">${manual}</div>
