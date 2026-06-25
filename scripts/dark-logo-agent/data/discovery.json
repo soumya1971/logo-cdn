@@ -1,0 +1,505 @@
+{
+  "perplexityai": {
+    "slug": "perplexityai",
+    "brandDomain": "perplexity.ai",
+    "status": "dark_found",
+    "candidates": [
+      {
+        "type": "other",
+        "file": "perplexityai__other.svg",
+        "bytes": 6174,
+        "src": "https://cdn.brandfetch.io/idNdawywEZ/theme/light/idD8-PWmuu.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      }
+    ]
+  },
+  "exa": {
+    "slug": "exa",
+    "brandDomain": "exa.ai",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "peopledatalabs": {
+    "slug": "peopledatalabs",
+    "brandDomain": "peopledatalabs.com",
+    "status": "dark_found",
+    "candidates": [
+      {
+        "type": "logo",
+        "file": "peopledatalabs__logo.svg",
+        "bytes": 9100,
+        "src": "https://cdn.brandfetch.io/idU7X6782V/theme/light/logo.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      }
+    ]
+  },
+  "linkedin": {
+    "slug": "linkedin",
+    "brandDomain": "linkedin.com",
+    "status": "dark_found",
+    "candidates": [
+      {
+        "type": "logo",
+        "file": "linkedin__logo.svg",
+        "bytes": 3009,
+        "src": "https://cdn.brandfetch.io/idJFz6sAsl/theme/light/logo.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      }
+    ]
+  },
+  "dropbox": {
+    "slug": "dropbox",
+    "brandDomain": "dropbox.com",
+    "status": "dark_found",
+    "candidates": [
+      {
+        "type": "logo",
+        "file": "dropbox__logo.svg",
+        "bytes": 2128,
+        "src": "https://cdn.brandfetch.io/idY3kwH_Nx/theme/light/logo.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      },
+      {
+        "type": "symbol",
+        "file": "dropbox__symbol.svg",
+        "bytes": 731,
+        "src": "https://cdn.brandfetch.io/idY3kwH_Nx/theme/light/symbol.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      }
+    ]
+  },
+  "listennotes": {
+    "slug": "listennotes",
+    "brandDomain": "listennotes.com",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "bolna": {
+    "slug": "bolna",
+    "brandDomain": "bolna.ai",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "dropbox_sign": {
+    "slug": "dropbox_sign",
+    "brandDomain": "sign.dropbox.com",
+    "status": "dark_found",
+    "candidates": [
+      {
+        "type": "logo",
+        "file": "dropbox_sign__logo.svg",
+        "bytes": 2128,
+        "src": "https://cdn.brandfetch.io/idY3kwH_Nx/theme/light/logo.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      },
+      {
+        "type": "symbol",
+        "file": "dropbox_sign__symbol.svg",
+        "bytes": 731,
+        "src": "https://cdn.brandfetch.io/idY3kwH_Nx/theme/light/symbol.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      }
+    ]
+  },
+  "screenshotone": {
+    "slug": "screenshotone",
+    "brandDomain": "screenshotone.com",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "ynab": {
+    "slug": "ynab",
+    "brandDomain": "ynab.com",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "aryn": {
+    "slug": "aryn",
+    "brandDomain": "aryn.ai",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "backendless": {
+    "slug": "backendless",
+    "brandDomain": "backendless.com",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "bigmailer": {
+    "slug": "bigmailer",
+    "brandDomain": "bigmailer.io",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "breathehr": {
+    "slug": "breathehr",
+    "brandDomain": "breathehr.com",
+    "status": "dark_found",
+    "candidates": [
+      {
+        "type": "logo",
+        "file": "breathehr__logo.svg",
+        "bytes": 9049,
+        "src": "https://cdn.brandfetch.io/idITJOO-3S/theme/light/logo.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      }
+    ]
+  },
+  "canny": {
+    "slug": "canny",
+    "brandDomain": "canny.io",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "corrently": {
+    "slug": "corrently",
+    "brandDomain": "console.corrently.io",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "cults": {
+    "slug": "cults",
+    "brandDomain": "cults3d.com",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "currencyscoop": {
+    "slug": "currencyscoop",
+    "brandDomain": "currencybeacon.com",
+    "status": "dark_found",
+    "candidates": [
+      {
+        "type": "logo",
+        "file": "currencyscoop__logo.svg",
+        "bytes": 9180,
+        "src": "https://cdn.brandfetch.io/idlUb6AUkr/theme/light/logo.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      }
+    ]
+  },
+  "docsumo": {
+    "slug": "docsumo",
+    "brandDomain": "docsumo.com",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "dotsimple": {
+    "slug": "dotsimple",
+    "brandDomain": "dotsimple.io",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "emailoctopus": {
+    "slug": "emailoctopus",
+    "brandDomain": "emailoctopus.com",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "extracta_ai": {
+    "slug": "extracta_ai",
+    "brandDomain": "extracta.ai",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "finerworks": {
+    "slug": "finerworks",
+    "brandDomain": "finerworks.com",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "fixer": {
+    "slug": "fixer",
+    "brandDomain": "fixer.io",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "fixer_io": {
+    "slug": "fixer_io",
+    "brandDomain": "fixer.io",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "gan_ai": {
+    "slug": "gan_ai",
+    "brandDomain": "gan.ai",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "genderapi_io": {
+    "slug": "genderapi_io",
+    "brandDomain": "genderapi.io",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "geoapify": {
+    "slug": "geoapify",
+    "brandDomain": "geoapify.com",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "hostinger": {
+    "slug": "hostinger",
+    "brandDomain": "hostinger.com",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "influxdb_cloud": {
+    "slug": "influxdb_cloud",
+    "brandDomain": "cloud2.influxdata.com",
+    "status": "dark_found",
+    "candidates": [
+      {
+        "type": "logo",
+        "file": "influxdb_cloud__logo.svg",
+        "bytes": 6577,
+        "src": "https://cdn.brandfetch.io/id7wWCIBGE/theme/light/logo.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      },
+      {
+        "type": "symbol",
+        "file": "influxdb_cloud__symbol.svg",
+        "bytes": 2214,
+        "src": "https://cdn.brandfetch.io/id7wWCIBGE/theme/light/symbol.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      }
+    ]
+  },
+  "knack": {
+    "slug": "knack",
+    "brandDomain": "knack.com",
+    "status": "dark_found",
+    "candidates": [
+      {
+        "type": "logo",
+        "file": "knack__logo.svg",
+        "bytes": 3199,
+        "src": "https://cdn.brandfetch.io/idy8E1jFr6/theme/light/logo.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      },
+      {
+        "type": "symbol",
+        "file": "knack__symbol.svg",
+        "bytes": 1930,
+        "src": "https://cdn.brandfetch.io/idy8E1jFr6/theme/light/symbol.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      },
+      {
+        "type": "other",
+        "file": "knack__other.svg",
+        "bytes": 3155,
+        "src": "https://cdn.brandfetch.io/idy8E1jFr6/theme/light/idL85uE5xq.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      }
+    ]
+  },
+  "lusha": {
+    "slug": "lusha",
+    "brandDomain": "lusha.com",
+    "status": "dark_found",
+    "candidates": [
+      {
+        "type": "logo",
+        "file": "lusha__logo.svg",
+        "bytes": 2547,
+        "src": "https://cdn.brandfetch.io/idNK4wkrOo/theme/light/logo.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      },
+      {
+        "type": "symbol",
+        "file": "lusha__symbol.svg",
+        "bytes": 1525,
+        "src": "https://cdn.brandfetch.io/idNK4wkrOo/theme/light/symbol.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      }
+    ]
+  },
+  "mailercloud": {
+    "slug": "mailercloud",
+    "brandDomain": "mailercloud.com",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "mails_so": {
+    "slug": "mails_so",
+    "brandDomain": "mails.so",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "metaphor": {
+    "slug": "metaphor",
+    "brandDomain": "metaphor.systems",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "moneybird": {
+    "slug": "moneybird",
+    "brandDomain": "moneybird.com",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "msg91": {
+    "slug": "msg91",
+    "brandDomain": "control.msg91.com",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "neo4j": {
+    "slug": "neo4j",
+    "brandDomain": "neo4j.com",
+    "status": "dark_found",
+    "candidates": [
+      {
+        "type": "logo",
+        "file": "neo4j__logo.svg",
+        "bytes": 1764,
+        "src": "https://cdn.brandfetch.io/idpMxmPV8l/theme/light/logo.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      }
+    ]
+  },
+  "niftyimages": {
+    "slug": "niftyimages",
+    "brandDomain": "niftyimages.com",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "openrouter": {
+    "slug": "openrouter",
+    "brandDomain": "openrouter.ai",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "phantombuster": {
+    "slug": "phantombuster",
+    "brandDomain": "phantombuster.com",
+    "status": "dark_found",
+    "candidates": [
+      {
+        "type": "logo",
+        "file": "phantombuster__logo.svg",
+        "bytes": 1937,
+        "src": "https://cdn.brandfetch.io/idLU0kwHk9/theme/light/logo.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      }
+    ]
+  },
+  "pilvio": {
+    "slug": "pilvio",
+    "brandDomain": "pilvio.com",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "pipeline_crm": {
+    "slug": "pipeline_crm",
+    "brandDomain": "pipelinecrm.com",
+    "status": "dark_found",
+    "candidates": [
+      {
+        "type": "logo",
+        "file": "pipeline_crm__logo.svg",
+        "bytes": 2386,
+        "src": "https://cdn.brandfetch.io/idwz7k6uWN/theme/light/logo.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      }
+    ]
+  },
+  "pylon_mcp": {
+    "slug": "pylon_mcp",
+    "brandDomain": "usepylon.com",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "raisely": {
+    "slug": "raisely",
+    "brandDomain": "raisely.com",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "remarkety": {
+    "slug": "remarkety",
+    "brandDomain": "remarkety.com",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "retently": {
+    "slug": "retently",
+    "brandDomain": "retently.com",
+    "status": "dark_found",
+    "candidates": [
+      {
+        "type": "logo",
+        "file": "retently__logo.svg",
+        "bytes": 3243,
+        "src": "https://cdn.brandfetch.io/idqCrlQIT2/theme/light/logo.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      }
+    ]
+  },
+  "ritekit": {
+    "slug": "ritekit",
+    "brandDomain": "ritekit.com",
+    "status": "dark_found",
+    "candidates": [
+      {
+        "type": "logo",
+        "file": "ritekit__logo.svg",
+        "bytes": 4827,
+        "src": "https://cdn.brandfetch.io/idCzZmhFBn/theme/light/logo.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      },
+      {
+        "type": "symbol",
+        "file": "ritekit__symbol.svg",
+        "bytes": 2075,
+        "src": "https://cdn.brandfetch.io/idCzZmhFBn/theme/light/symbol.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      }
+    ]
+  },
+  "salesflare": {
+    "slug": "salesflare",
+    "brandDomain": "salesflare.com",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "sap_successfactors": {
+    "slug": "sap_successfactors",
+    "brandDomain": "sap.com",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "sendspark": {
+    "slug": "sendspark",
+    "brandDomain": "sendspark.com",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "sms_alert": {
+    "slug": "sms_alert",
+    "brandDomain": "smsalert.co.in",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "starton": {
+    "slug": "starton",
+    "brandDomain": "starton.com",
+    "status": "dark_found",
+    "candidates": [
+      {
+        "type": "logo",
+        "file": "starton__logo.svg",
+        "bytes": 3129,
+        "src": "https://cdn.brandfetch.io/idADd6jwfG/theme/light/logo.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      }
+    ]
+  },
+  "timelinesai": {
+    "slug": "timelinesai",
+    "brandDomain": "timelines.ai",
+    "status": "no_dark_svg",
+    "candidates": []
+  },
+  "tomtom": {
+    "slug": "tomtom",
+    "brandDomain": "developer.tomtom.com",
+    "status": "dark_found",
+    "candidates": [
+      {
+        "type": "logo",
+        "file": "tomtom__logo.svg",
+        "bytes": 2580,
+        "src": "https://cdn.brandfetch.io/idSc-elqPq/theme/light/logo.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      },
+      {
+        "type": "symbol",
+        "file": "tomtom__symbol.svg",
+        "bytes": 808,
+        "src": "https://cdn.brandfetch.io/idSc-elqPq/theme/light/symbol.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      },
+      {
+        "type": "other",
+        "file": "tomtom__other.svg",
+        "bytes": 2559,
+        "src": "https://cdn.brandfetch.io/idSc-elqPq/theme/light/idlxvndKps.svg?c=1bxrzlcypk1lmq14k7hjzj9ihecZQ-S2l6R"
+      }
+    ]
+  }
+}

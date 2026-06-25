@@ -1,0 +1,7 @@
+{
+  "_comment": "Human-approved slug -> candidate file mapping (output of the stage-5 review gate). Rejected on brand-fidelity grounds: cursor (grey 3D gradient more recognizable than flat white), dropbox_sign (iconic Dropbox blue already legible). Dropped: rev_ai — the live API's auto-flip already produces an identical white result, so a dedicated variant adds nothing.",
+  "approved": {
+    "currencyscoop": "currencyscoop__logo.svg",
+    "phantombuster": "phantombuster__logo.svg"
+  }
+}

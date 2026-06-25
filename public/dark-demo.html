@@ -1,0 +1,45 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Dark-mode logo agent — live preview</title>
+<style>
+  body{margin:0;background:#0a0a0b;color:#e8e8ec;font-family:-apple-system,system-ui,sans-serif;}
+  .wrap{max-width:980px;margin:0 auto;padding:44px 24px 80px;}
+  h1{font-size:24px;margin:0 0 6px;} p.sub{color:#8a8a92;margin:0 0 28px;font-size:14px;}
+  .legend{color:#8a8a92;font-size:12px;margin-bottom:18px;}
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;}
+  .card{border:1px solid #1f1f24;border-radius:14px;overflow:hidden;background:#101013;}
+  .name{padding:10px 14px;font:600 13px ui-monospace,monospace;border-bottom:1px solid #1f1f24;display:flex;justify-content:space-between;}
+  .name .b{font-weight:400;font-size:10px;padding:2px 7px;border-radius:5px;}
+  .b.fix{background:#23351f;color:#5fe39b;} .b.keep{background:#2a2a30;color:#9aa0aa;} .b.auto{background:#1d2d3a;color:#6db3e6;}
+  .halves{display:flex;}
+  .half{flex:1;height:120px;display:flex;align-items:center;justify-content:center;position:relative;}
+  .half.light{background:#ffffff;} .half.dark{background:#0a0a0b;}
+  .half img{max-height:46px;max-width:78%;}
+  .half span{position:absolute;top:8px;left:10px;font:9px ui-monospace,monospace;text-transform:uppercase;letter-spacing:.5px;}
+  .half.light span{color:#888;} .half.dark span{color:#666;}
+</style></head>
+<body><div class="wrap">
+  <h1>Dark-mode logo agent — live preview</h1>
+  <p class="sub">Each logo loaded straight from the local API: left = <code>/api/{slug}</code> on a light surface, right = <code>/api/{slug}?theme=dark</code> on the real dark surface. This is what composio.dev would render in dark mode.</p>
+  <p class="legend">🟢 = agent wrote a dark variant &nbsp;·&nbsp; 🔵 = already handled by the live auto-flip (agent left it alone) &nbsp;·&nbsp; ⚪ = kept as-is (brand-recognizable)</p>
+  <div class="grid" id="grid"></div>
+</div>
+<script>
+  const items = [
+    ['currencyscoop','fix'], ['phantombuster','fix'],
+    ['rev_ai','auto'], // already handled by the live auto-flip — agent correctly left it alone
+    ['influxdb_cloud','keep'], ['lusha','keep'], ['dropbox_sign','keep'],
+    ['databricks','keep'], ['cursor','keep'],
+  ];
+  const grid = document.getElementById('grid');
+  for (const [slug, kind] of items) {
+    const div = document.createElement('div');
+    div.className = 'card';
+    div.innerHTML = `
+      <div class="name"><span>${slug}</span><span class="b ${kind}">${kind === 'fix' ? 'dark variant' : kind === 'auto' ? 'auto-flip' : 'kept'}</span></div>
+      <div class="halves">
+        <div class="half light"><span>light</span><img src="/api/${slug}" alt="${slug}"></div>
+        <div class="half dark"><span>dark</span><img src="/api/${slug}?theme=dark" alt="${slug} dark"></div>
+      </div>`;
+    grid.appendChild(div);
+  }
+</script></body></html>

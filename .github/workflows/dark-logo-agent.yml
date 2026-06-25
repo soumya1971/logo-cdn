@@ -1,0 +1,95 @@
+name: dark-logo-agent
+
+# Autonomous dark-mode logo agent.
+#
+# What it does, unattended:
+#   • when a new logo is added (push) OR daily (schedule), run the per-logo agent
+#   • confident dark win  -> write {slug}-dark.svg and open a PR (human merges)
+#   • broken / borderline -> escalate (TODO + designer ping), no change
+#   • fine on dark        -> do nothing
+#
+# SAFETY INTERLOCK (important for the trial): this workflow runs in DRY-RUN unless
+# BOTH (a) it's triggered with apply=true AND (b) the repo variable
+# DARK_LOGO_AGENT_ENABLED == 'true' (which does not exist until someone sets it).
+# So until Malay explicitly enables it, it can only ever report — never write or PR.
+
+on:
+  push:
+    paths: ["src/assets/**.svg"]
+  schedule:
+    - cron: "0 9 * * *" # daily 09:00 UTC — backstop for logos added outside the repo
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "Write dark variants + open a PR (otherwise dry-run)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  agent:
+    runs-on: ubuntu-latest
+    env:
+      # apply only when explicitly dispatched AND the repo owner has enabled the agent
+      AGENT_APPLY: ${{ github.event_name == 'workflow_dispatch' && inputs.apply == true && vars.DARK_LOGO_AGENT_ENABLED == 'true' }}
+      COMPOSIO_API_KEY: ${{ secrets.COMPOSIO_API_KEY }}
+      BRANDFETCH_API_KEY: ${{ secrets.BRANDFETCH_API_KEY }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 } # so a push diff can find newly-added assets
+
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+
+      - uses: browser-actions/setup-chrome@v1
+        id: chrome
+
+      - name: Install agent deps
+        working-directory: scripts/dark-logo-agent
+        run: npm install --no-fund --no-audit
+
+      - name: Determine target slugs
+        id: targets
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then
+            # newly-added light assets in this push (exclude *-dark.svg)
+            git diff --name-only --diff-filter=A ${{ github.event.before }} ${{ github.sha }} \
+              | grep -E '^src/assets/.*\.svg$' | grep -v -- '-dark\.svg$' \
+              | sed -E 's#src/assets/(.*)\.svg#\1#' > targets.txt || true
+          else
+            # scheduled / manual: scan Composio for toolkits we haven't processed
+            node scripts/dark-logo-agent/scan-new.mjs > targets.txt
+          fi
+          echo "count=$(wc -l < targets.txt | tr -d ' ')" >> "$GITHUB_OUTPUT"
+          echo "targets:"; cat targets.txt
+
+      - name: Run agent per target
+        if: steps.targets.outputs.count != '0'
+        env:
+          CHROME_PATH: ${{ steps.chrome.outputs.chrome-path }}
+        run: |
+          FLAG=""; [ "$AGENT_APPLY" = "true" ] && FLAG="--apply"
+          echo "Mode: ${AGENT_APPLY:+APPLY}${AGENT_APPLY:-DRY-RUN}"
+          while read -r slug; do
+            [ -z "$slug" ] && continue
+            node scripts/dark-logo-agent/agent.mjs "$slug" $FLAG | tee -a "$GITHUB_STEP_SUMMARY"
+          done < targets.txt
+
+      - name: Open PR for written dark variants
+        if: env.AGENT_APPLY == 'true'
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: dark-logos/auto
+          title: "Auto: dark-mode logo variants"
+          commit-message: "Add dark-mode logo variants (dark-logo-agent)"
+          body: |
+            Automated by `dark-logo-agent`. Each change is a logo that was illegible on
+            dark and had a verified, brand-matching white candidate (3-vote vision consensus).
+            Logos needing manual art are listed in `scripts/dark-logo-agent/data/manual-todo.md`.
+          add-paths: |
+            src/assets/*-dark.svg
+            scripts/dark-logo-agent/data/manual-todo.md

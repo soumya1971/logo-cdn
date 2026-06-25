@@ -1,0 +1,19 @@
+{
+  "name": "dark-logo-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Detects and extracts dark-mode logo variants for Composio toolkits, written as src/assets/{slug}-dark.svg in logo-cdn.",
+  "scripts": {
+    "triage": "node triage.mjs",
+    "resolve-domains": "node resolve-domains.mjs",
+    "discover": "node discover.mjs",
+    "normalize": "node normalize.mjs",
+    "review": "node build-review.mjs"
+  },
+  "dependencies": {
+    "@composio/core": "latest",
+    "@anthropic-ai/sdk": "latest",
+    "svgo": "latest"
+  }
+}

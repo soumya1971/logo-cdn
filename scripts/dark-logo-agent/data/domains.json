@@ -1,0 +1,182 @@
+{
+  "brightdata_mcp": {
+    "slug": "brightdata_mcp",
+    "appUrl": "https://mcp.brightdata.com/mcp",
+    "brandDomain": "brightdata.com",
+    "source": "meta.app_url"
+  },
+  "active_trail": {
+    "slug": "active_trail",
+    "appUrl": "https://activetrail.com/",
+    "brandDomain": "activetrail.com",
+    "source": "meta.app_url"
+  },
+  "addressfinder": {
+    "slug": "addressfinder",
+    "appUrl": "https://addressfinder.com.au",
+    "brandDomain": "addressfinder.com.au",
+    "source": "meta.app_url"
+  },
+  "basecamp": {
+    "slug": "basecamp",
+    "appUrl": "https://basecamp.com",
+    "brandDomain": "basecamp.com",
+    "source": "meta.app_url"
+  },
+  "bettercontact": {
+    "slug": "bettercontact",
+    "appUrl": "https://bettercontact.rocks/",
+    "brandDomain": "bettercontact.rocks",
+    "source": "meta.app_url"
+  },
+  "breathehr": {
+    "slug": "breathehr",
+    "appUrl": "https://www.breathehr.com/",
+    "brandDomain": "breathehr.com",
+    "source": "meta.app_url"
+  },
+  "clicksend": {
+    "slug": "clicksend",
+    "appUrl": "https://clicksend.com",
+    "brandDomain": "clicksend.com",
+    "source": "meta.app_url"
+  },
+  "clientary": {
+    "slug": "clientary",
+    "appUrl": "https://www.clientary.com/",
+    "brandDomain": "clientary.com",
+    "source": "meta.app_url"
+  },
+  "codemagic": {
+    "slug": "codemagic",
+    "appUrl": "https://codemagic.io/start/",
+    "brandDomain": "codemagic.io",
+    "source": "meta.app_url"
+  },
+  "cody": {
+    "slug": "cody",
+    "appUrl": "https://meetcody.ai/",
+    "brandDomain": "meetcody.ai",
+    "source": "meta.app_url"
+  },
+  "commcare": {
+    "slug": "commcare",
+    "appUrl": "https://www.dimagi.com/commcare/",
+    "brandDomain": "dimagi.com",
+    "source": "meta.app_url"
+  },
+  "context7_mcp": {
+    "slug": "context7_mcp",
+    "appUrl": "https://mcp.context7.com/mcp",
+    "brandDomain": "context7.com",
+    "source": "meta.app_url"
+  },
+  "currencyscoop": {
+    "slug": "currencyscoop",
+    "appUrl": "https://currencybeacon.com/",
+    "brandDomain": "currencybeacon.com",
+    "source": "meta.app_url"
+  },
+  "cursor": {
+    "slug": "cursor",
+    "appUrl": "https://cursor.com",
+    "brandDomain": "cursor.com",
+    "source": "meta.app_url"
+  },
+  "dart": {
+    "slug": "dart",
+    "appUrl": "https://www.itsdart.com/",
+    "brandDomain": "itsdart.com",
+    "source": "meta.app_url"
+  },
+  "data247": {
+    "slug": "data247",
+    "appUrl": "https://www.data247.com/",
+    "brandDomain": "data247.com",
+    "source": "meta.app_url"
+  },
+  "databox": {
+    "slug": "databox",
+    "appUrl": "https://databox.com/",
+    "brandDomain": "databox.com",
+    "source": "meta.app_url"
+  },
+  "databricks": {
+    "slug": "databricks",
+    "appUrl": "https://www.databricks.com/",
+    "brandDomain": "databricks.com",
+    "source": "meta.app_url"
+  },
+  "datascope": {
+    "slug": "datascope",
+    "appUrl": "https://www.mydatascope.com",
+    "brandDomain": "mydatascope.com",
+    "source": "meta.app_url"
+  },
+  "deepimage": {
+    "slug": "deepimage",
+    "appUrl": "https://deep-image.ai/",
+    "brandDomain": "deep-image.ai",
+    "source": "meta.app_url"
+  },
+  "deepseek": {
+    "slug": "deepseek",
+    "appUrl": "https://deepseek.com/",
+    "brandDomain": "deepseek.com",
+    "source": "meta.app_url"
+  },
+  "delighted": {
+    "slug": "delighted",
+    "appUrl": "https://delighted.com/",
+    "brandDomain": "delighted.com",
+    "source": "meta.app_url"
+  },
+  "deployhq": {
+    "slug": "deployhq",
+    "appUrl": "https://www.deployhq.com/",
+    "brandDomain": "deployhq.com",
+    "source": "meta.app_url"
+  },
+  "devin_mcp": {
+    "slug": "devin_mcp",
+    "appUrl": "https://mcp.devin.ai/mcp",
+    "brandDomain": "devin.ai",
+    "source": "meta.app_url"
+  },
+  "docparser": {
+    "slug": "docparser",
+    "appUrl": "https://docparser.com",
+    "brandDomain": "docparser.com",
+    "source": "meta.app_url"
+  },
+  "docraptor": {
+    "slug": "docraptor",
+    "appUrl": "https://docraptor.com/",
+    "brandDomain": "docraptor.com",
+    "source": "meta.app_url"
+  },
+  "docsautomator": {
+    "slug": "docsautomator",
+    "appUrl": "https://www.docsautomator.co/",
+    "brandDomain": "docsautomator.co",
+    "source": "meta.app_url"
+  },
+  "doppler": {
+    "slug": "doppler",
+    "appUrl": "https://www.doppler.com",
+    "brandDomain": "doppler.com",
+    "source": "meta.app_url"
+  },
+  "dub": {
+    "slug": "dub",
+    "appUrl": "https://dub.co",
+    "brandDomain": "dub.co",
+    "source": "meta.app_url"
+  },
+  "dynapictures": {
+    "slug": "dynapictures",
+    "appUrl": "https://dynapictures.com/",
+    "brandDomain": "dynapictures.com",
+    "source": "meta.app_url"
+  }
+}

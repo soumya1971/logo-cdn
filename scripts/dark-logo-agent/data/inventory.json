@@ -1,0 +1,6286 @@
+{
+  "items": [
+    {
+      "slug": "gmail",
+      "name": "Gmail",
+      "brandDomain": "mail.google.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "composio",
+      "name": "Composio",
+      "brandDomain": "composio.dev",
+      "hasAsset": true
+    },
+    {
+      "slug": "github",
+      "name": "GitHub",
+      "brandDomain": "github.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "googlecalendar",
+      "name": "Google Calendar",
+      "brandDomain": "calendar.google.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "notion",
+      "name": "Notion",
+      "brandDomain": "notion.so",
+      "hasAsset": true
+    },
+    {
+      "slug": "googlesheets",
+      "name": "Google Sheets",
+      "brandDomain": "sheets.google.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "slack",
+      "name": "Slack",
+      "brandDomain": "slack.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "supabase",
+      "name": "Supabase",
+      "brandDomain": "supabase.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "outlook",
+      "name": "Outlook",
+      "brandDomain": "microsoft.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "perplexityai",
+      "name": "Perplexity AI",
+      "brandDomain": "perplexity.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "twitter",
+      "name": "Twitter",
+      "brandDomain": "x.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "googledrive",
+      "name": "Google Drive",
+      "brandDomain": "drive.google.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "googledocs",
+      "name": "Google Docs",
+      "brandDomain": "docs.google.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "hubspot",
+      "name": "HubSpot",
+      "brandDomain": "hubspot.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "linear",
+      "name": "Linear",
+      "brandDomain": "linear.app",
+      "hasAsset": true
+    },
+    {
+      "slug": "airtable",
+      "name": "Airtable",
+      "brandDomain": "airtable.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "codeinterpreter",
+      "name": "Code Interpreter",
+      "brandDomain": "composio.dev",
+      "hasAsset": true
+    },
+    {
+      "slug": "serpapi",
+      "name": "SerpApi",
+      "brandDomain": "serpapi.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "jira",
+      "name": "Jira",
+      "brandDomain": "atlassian.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "firecrawl",
+      "name": "Firecrawl",
+      "brandDomain": "firecrawl.dev",
+      "hasAsset": true
+    },
+    {
+      "slug": "tavily",
+      "name": "Tavily",
+      "brandDomain": "composio.dev",
+      "hasAsset": true
+    },
+    {
+      "slug": "youtube",
+      "name": "YouTube",
+      "brandDomain": "youtube.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "slackbot",
+      "name": "Slackbot",
+      "brandDomain": "slack.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "canvas",
+      "name": "Canvas",
+      "brandDomain": "instructure.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "bitbucket",
+      "name": "Bitbucket",
+      "brandDomain": "bitbucket.org",
+      "hasAsset": true
+    },
+    {
+      "slug": "googletasks",
+      "name": "Google Tasks",
+      "brandDomain": "tasks.google.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "discord",
+      "name": "Discord",
+      "brandDomain": "composio.dev",
+      "hasAsset": true
+    },
+    {
+      "slug": "figma",
+      "name": "Figma",
+      "brandDomain": "figma.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "composio_search",
+      "name": "Composio Search",
+      "brandDomain": "composio.dev",
+      "hasAsset": true
+    },
+    {
+      "slug": "reddit",
+      "name": "Reddit",
+      "brandDomain": "reddit.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "cal",
+      "name": "Cal",
+      "brandDomain": "cal.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "wrike",
+      "name": "Wrike",
+      "brandDomain": "wrike.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "exa",
+      "name": "Exa",
+      "brandDomain": "exa.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "sentry",
+      "name": "Sentry",
+      "brandDomain": "sentry.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "snowflake",
+      "name": "Snowflake",
+      "brandDomain": "snowflake.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "hackernews",
+      "name": "Hacker News",
+      "brandDomain": "news.ycombinator.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "elevenlabs",
+      "name": "ElevenLabs",
+      "brandDomain": "elevenlabs.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "microsoft_teams",
+      "name": "Microsoft Teams",
+      "brandDomain": "microsoft.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "asana",
+      "name": "Asana",
+      "brandDomain": "asana.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "peopledatalabs",
+      "name": "People Data Labs",
+      "brandDomain": "peopledatalabs.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "shopify",
+      "name": "Shopify",
+      "brandDomain": "shopify.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "linkedin",
+      "name": "LinkedIn",
+      "brandDomain": "linkedin.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "google_maps",
+      "name": "Google Maps",
+      "brandDomain": "google.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "one_drive",
+      "name": "OneDrive",
+      "brandDomain": "microsoft.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "docusign",
+      "name": "DocuSign",
+      "brandDomain": "docusign.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "discordbot",
+      "name": "Discord Bot",
+      "brandDomain": "discord.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "salesforce",
+      "name": "Salesforce",
+      "brandDomain": "salesforce.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "calendly",
+      "name": "Calendly",
+      "brandDomain": "calendly.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "trello",
+      "name": "Trello",
+      "brandDomain": "trello.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "apollo",
+      "name": "Apollo",
+      "brandDomain": "apollo.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "semrush",
+      "name": "Semrush",
+      "brandDomain": "semrush.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "mem0",
+      "name": "Mem0",
+      "brandDomain": "mem0.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "neon",
+      "name": "Neon",
+      "brandDomain": "neon.tech",
+      "hasAsset": true
+    },
+    {
+      "slug": "weathermap",
+      "name": "OpenWeatherMap",
+      "brandDomain": "openweathermap.org",
+      "hasAsset": true
+    },
+    {
+      "slug": "posthog",
+      "name": "PostHog",
+      "brandDomain": "posthog.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "clickup",
+      "name": "ClickUp",
+      "brandDomain": "clickup.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "brevo",
+      "name": "Brevo",
+      "brandDomain": "brevo.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "stripe",
+      "name": "Stripe",
+      "brandDomain": "stripe.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "klaviyo",
+      "name": "Klaviyo",
+      "brandDomain": "klaviyo.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "browserbase_tool",
+      "name": "Browserbase",
+      "brandDomain": "browserbase.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "mailchimp",
+      "name": "Mailchimp",
+      "brandDomain": "mailchimp.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "attio",
+      "name": "Attio",
+      "brandDomain": "attio.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "googlemeet",
+      "name": "Google Meet",
+      "brandDomain": "meet.google.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "text_to_pdf",
+      "name": "Text to PDF",
+      "brandDomain": "composio.dev",
+      "hasAsset": true
+    },
+    {
+      "slug": "zoho",
+      "name": "Zoho",
+      "brandDomain": "zoho.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "fireflies",
+      "name": "Fireflies",
+      "brandDomain": "fireflies.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "dropbox",
+      "name": "Dropbox",
+      "brandDomain": "dropbox.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "shortcut",
+      "name": "Shortcut",
+      "brandDomain": "shortcut.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "confluence",
+      "name": "Confluence",
+      "brandDomain": "atlassian.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "freshdesk",
+      "name": "Freshdesk",
+      "brandDomain": "freshworks.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "borneo",
+      "name": "Borneo",
+      "brandDomain": "borneo.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "mixpanel",
+      "name": "Mixpanel",
+      "brandDomain": "mixpanel.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "coda",
+      "name": "Coda",
+      "brandDomain": "coda.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "acculynx",
+      "name": "Acculynx",
+      "brandDomain": "acculynx.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "ahrefs",
+      "name": "Ahrefs",
+      "brandDomain": "ahrefs.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "affinity",
+      "name": "Affinity",
+      "brandDomain": "affinity.co",
+      "hasAsset": true
+    },
+    {
+      "slug": "amplitude",
+      "name": "Amplitude",
+      "brandDomain": "amplitude.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "heygen",
+      "name": "HeyGen",
+      "brandDomain": "heygen.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "agencyzoom",
+      "name": "AgencyZoom",
+      "brandDomain": "agencyzoom.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "googlebigquery",
+      "name": "Google BigQuery",
+      "brandDomain": "cloud.google.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "microsoft_clarity",
+      "name": "Microsoft Clarity",
+      "brandDomain": "clarity.microsoft.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "coinbase",
+      "name": "Coinbase",
+      "brandDomain": "coinbase.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "monday",
+      "name": "Monday",
+      "brandDomain": "monday.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "semanticscholar",
+      "name": "Semantic Scholar",
+      "brandDomain": "semanticscholar.org",
+      "hasAsset": true
+    },
+    {
+      "slug": "sendgrid",
+      "name": "SendGrid",
+      "brandDomain": "login.sendgrid.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "junglescout",
+      "name": "Jungle Scout",
+      "brandDomain": "junglescout.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "pipedrive",
+      "name": "Pipedrive",
+      "brandDomain": "pipedrive.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "bamboohr",
+      "name": "BambooHR",
+      "brandDomain": "bamboohr.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "whatsapp",
+      "name": "WhatsApp",
+      "brandDomain": "web.whatsapp.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "dynamics365",
+      "name": "Dynamics 365",
+      "brandDomain": "microsoft.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "zendesk",
+      "name": "Zendesk",
+      "brandDomain": "zendesk.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "googlephotos",
+      "name": "Google Photos",
+      "brandDomain": "photos.google.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "lmnt",
+      "name": "LMNT",
+      "brandDomain": "drinklmnt.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "metaads",
+      "name": "Meta Ads",
+      "brandDomain": "business.meta.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "zenrows",
+      "name": "ZenRows",
+      "brandDomain": "zenrows.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "googlesuper",
+      "name": "Google Super",
+      "brandDomain": "google.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "browser_tool",
+      "name": "Browser Tool",
+      "brandDomain": "composio.dev",
+      "hasAsset": true
+    },
+    {
+      "slug": "yousearch",
+      "name": "You.com",
+      "brandDomain": "you.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "linkup",
+      "name": "Linkup",
+      "brandDomain": "linkup.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "listennotes",
+      "name": "Listen Notes",
+      "brandDomain": "listennotes.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "typefully",
+      "name": "Typefully",
+      "brandDomain": "typefully.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "bolna",
+      "name": "Bolna",
+      "brandDomain": "bolna.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "rocketlane",
+      "name": "Rocketlane",
+      "brandDomain": "rocketlane.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "zoom",
+      "name": "Zoom",
+      "brandDomain": "zoom.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "onepage",
+      "name": "Onepage",
+      "brandDomain": "onepagerapp.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "entelligence",
+      "name": "Entelligence",
+      "brandDomain": "entelligence.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "retellai",
+      "name": "Retell AI",
+      "brandDomain": "retellai.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "servicenow",
+      "name": "ServiceNow",
+      "brandDomain": "servicenow.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "googleads",
+      "name": "Google Ads",
+      "brandDomain": "composio.dev",
+      "hasAsset": true
+    },
+    {
+      "slug": "pagerduty",
+      "name": "PagerDuty",
+      "brandDomain": "pagerduty.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "toneden",
+      "name": "Toneden",
+      "brandDomain": "toneden.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "rafflys",
+      "name": "Rafflys",
+      "brandDomain": "app-sorteos.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "finage",
+      "name": "Finage",
+      "brandDomain": "finage.co.uk",
+      "hasAsset": true
+    },
+    {
+      "slug": "fomo",
+      "name": "Fomo",
+      "brandDomain": "fomo.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "bannerbear",
+      "name": "Bannerbear",
+      "brandDomain": "bannerbear.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "miro",
+      "name": "Miro",
+      "brandDomain": "miro.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "share_point",
+      "name": "SharePoint",
+      "brandDomain": "microsoft.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "mocean",
+      "name": "Mocean",
+      "brandDomain": "moceanapi.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "formcarry",
+      "name": "Formcarry",
+      "brandDomain": "formcarry.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "appdrag",
+      "name": "AppDrag",
+      "brandDomain": "appdrag.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "metatextai",
+      "name": "Metatextai",
+      "brandDomain": "metatext.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "breezy_hr",
+      "name": "Breezy Hr",
+      "brandDomain": "breezy.hr",
+      "hasAsset": true
+    },
+    {
+      "slug": "launch_darkly",
+      "name": "LaunchDarkly",
+      "brandDomain": "launchdarkly.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "mailerlite",
+      "name": "MailerLite",
+      "brandDomain": "mailerlite.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "contentful",
+      "name": "Contentful",
+      "brandDomain": "contentful.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "close",
+      "name": "Close",
+      "brandDomain": "close.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "docmosis",
+      "name": "Docmosis",
+      "brandDomain": "docmosis.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "ably",
+      "name": "Ably",
+      "brandDomain": "ably.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "more_trees",
+      "name": "More Trees",
+      "brandDomain": "moretrees.eco",
+      "hasAsset": true
+    },
+    {
+      "slug": "netsuite",
+      "name": "Netsuite",
+      "brandDomain": "netsuite.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "moz",
+      "name": "Moz",
+      "brandDomain": "moz.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "recallai",
+      "name": "Recall.ai",
+      "brandDomain": "recall.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "apaleo",
+      "name": "Apaleo",
+      "brandDomain": "apaleo.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "survey_monkey",
+      "name": "SurveyMonkey",
+      "brandDomain": "surveymonkey.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "zoho_books",
+      "name": "Zoho Books",
+      "brandDomain": "zoho.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "zoho_inventory",
+      "name": "Zoho Inventory",
+      "brandDomain": "zoho.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "facebook",
+      "name": "Facebook",
+      "brandDomain": "facebook.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "tinypng",
+      "name": "TinyPNG",
+      "brandDomain": "tinypng.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "mopinion",
+      "name": "Mopinion",
+      "brandDomain": "mopinion.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "crustdata",
+      "name": "Crustdata",
+      "brandDomain": "crustdata.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "webex",
+      "name": "Webex",
+      "brandDomain": "webex.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "brandfetch",
+      "name": "Brandfetch",
+      "brandDomain": "brandfetch.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "canva",
+      "name": "Canva",
+      "brandDomain": "canva.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "digicert",
+      "name": "Digicert",
+      "brandDomain": "digicert.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "dailybot",
+      "name": "Dailybot",
+      "brandDomain": "dailybot.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "linkhut",
+      "name": "Linkhut",
+      "brandDomain": "linkhut.org",
+      "hasAsset": true
+    },
+    {
+      "slug": "dropbox_sign",
+      "name": "Dropbox Sign",
+      "brandDomain": "sign.dropbox.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "timely",
+      "name": "Timely",
+      "brandDomain": "timelyapp.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "box",
+      "name": "Box",
+      "brandDomain": "box.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "smugmug",
+      "name": "SmugMug",
+      "brandDomain": "smugmug.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "productboard",
+      "name": "Productboard",
+      "brandDomain": "productboard.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "blackbaud",
+      "name": "Blackbaud",
+      "brandDomain": "blackbaud.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "webflow",
+      "name": "Webflow",
+      "brandDomain": "webflow.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "amcards",
+      "name": "Amcards",
+      "brandDomain": "amcards.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "simplesat",
+      "name": "Simplesat",
+      "brandDomain": "simplesat.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "flutterwave",
+      "name": "Flutterwave",
+      "brandDomain": "flutterwave.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "hackerrank_work",
+      "name": "HackerRank Work",
+      "brandDomain": "hackerrank.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "freshbooks",
+      "name": "FreshBooks",
+      "brandDomain": "freshbooks.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "process_street",
+      "name": "Process Street",
+      "brandDomain": "process.st",
+      "hasAsset": true
+    },
+    {
+      "slug": "screenshotone",
+      "name": "ScreenshotOne",
+      "brandDomain": "screenshotone.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "chatwork",
+      "name": "Chatwork",
+      "brandDomain": "go.chatwork.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "klipfolio",
+      "name": "Klipfolio",
+      "brandDomain": "klipfolio.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "demio",
+      "name": "Demio",
+      "brandDomain": "demio.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "altoviz",
+      "name": "Altoviz",
+      "brandDomain": "altoviz.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "d2lbrightspace",
+      "name": "D2L Brightspace",
+      "brandDomain": "d2l.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "blackboard",
+      "name": "Blackboard",
+      "brandDomain": "blackboard.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "lever",
+      "name": "Lever",
+      "brandDomain": "lever.co",
+      "hasAsset": true
+    },
+    {
+      "slug": "zoho_bigin",
+      "name": "Zoho Bigin",
+      "brandDomain": "bigin.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "pandadoc",
+      "name": "PandaDoc",
+      "brandDomain": "pandadoc.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "workiom",
+      "name": "Workiom",
+      "brandDomain": "workiom.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "lexoffice",
+      "name": "Lexoffice",
+      "brandDomain": "office.lexware.de",
+      "hasAsset": true
+    },
+    {
+      "slug": "gorgias",
+      "name": "Gorgias",
+      "brandDomain": "gorgias.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "google_analytics",
+      "name": "Google Analytics",
+      "brandDomain": "analytics.google.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "todoist",
+      "name": "Todoist",
+      "brandDomain": "todoist.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "zoho_desk",
+      "name": "Zoho Desk",
+      "brandDomain": "zoho.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "ashby",
+      "name": "Ashby",
+      "brandDomain": "ashbyhq.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "datarobot",
+      "name": "DataRobot",
+      "brandDomain": "datarobot.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "ngrok",
+      "name": "Ngrok",
+      "brandDomain": "ngrok.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "square",
+      "name": "Square",
+      "brandDomain": "squareup.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "yandex",
+      "name": "Yandex",
+      "brandDomain": "yandex.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "baserow",
+      "name": "Baserow",
+      "brandDomain": "baserow.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "dialpad",
+      "name": "Dialpad",
+      "brandDomain": "dialpad.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "formsite",
+      "name": "Formsite",
+      "brandDomain": "formsite.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "ynab",
+      "name": "YNAB",
+      "brandDomain": "ynab.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "kommo",
+      "name": "Kommo",
+      "brandDomain": "kommo.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "tisane",
+      "name": "Tisane",
+      "brandDomain": "tisane.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "coinmarketcal",
+      "name": "CoinMarketCal",
+      "brandDomain": "coinmarketcal.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "browseai",
+      "name": "Browseai",
+      "brandDomain": "browseai.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "maintainx",
+      "name": "Maintainx",
+      "brandDomain": "getmaintainx.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "tinyurl",
+      "name": "Tinyurl",
+      "brandDomain": "tinyurl.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "bitwarden",
+      "name": "Bitwarden",
+      "brandDomain": "bitwarden.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "epic_games",
+      "name": "Epic Games",
+      "brandDomain": "store.epicgames.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "timecamp",
+      "name": "TimeCamp",
+      "brandDomain": "timecamp.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "piggy",
+      "name": "Piggy",
+      "brandDomain": "piggy.eu",
+      "hasAsset": true
+    },
+    {
+      "slug": "alchemy",
+      "name": "Alchemy",
+      "brandDomain": "alchemy.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "gumroad",
+      "name": "Gumroad",
+      "brandDomain": "gumroad.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "foursquare",
+      "name": "Foursquare",
+      "brandDomain": "foursquare.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "open_sea",
+      "name": "OpenSea",
+      "brandDomain": "opensea.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "humanloop",
+      "name": "Humanloop",
+      "brandDomain": "humanloop.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "zoominfo",
+      "name": "Zoominfo",
+      "brandDomain": "zoominfo.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "gong",
+      "name": "Gong",
+      "brandDomain": "gong.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "placekey",
+      "name": "Placekey",
+      "brandDomain": "placekey.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "datagma",
+      "name": "Datagma",
+      "brandDomain": "datagma.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "servicem8",
+      "name": "Servicem8",
+      "brandDomain": "servicem8.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "textrazor",
+      "name": "TextRazor",
+      "brandDomain": "textrazor.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "bubble",
+      "name": "Bubble",
+      "brandDomain": "bubble.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "chmeetings",
+      "name": "Chmeetings",
+      "brandDomain": "chmeetings.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "cloudflare",
+      "name": "Cloudflare",
+      "brandDomain": "dash.cloudflare.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "harvest",
+      "name": "Harvest",
+      "brandDomain": "getharvest.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "wakatime",
+      "name": "WakaTime",
+      "brandDomain": "wakatime.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "xero",
+      "name": "Xero",
+      "brandDomain": "xero.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "boldsign",
+      "name": "Boldsign",
+      "brandDomain": "boldsign.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "active_campaign",
+      "name": "ActiveCampaign",
+      "brandDomain": "activecampaign.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "zoho_mail",
+      "name": "Zoho Mail",
+      "brandDomain": "zoho.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "mural",
+      "name": "Mural",
+      "brandDomain": "mural.co",
+      "hasAsset": true
+    },
+    {
+      "slug": "brex",
+      "name": "Brex",
+      "brandDomain": "brex.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "intercom",
+      "name": "Intercom",
+      "brandDomain": "intercom.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "highlevel",
+      "name": "Highlevel",
+      "brandDomain": "gohighlevel.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "eventbrite",
+      "name": "Eventbrite",
+      "brandDomain": "eventbrite.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "beeminder",
+      "name": "Beeminder",
+      "brandDomain": "beeminder.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "rocket_reach",
+      "name": "RocketReach",
+      "brandDomain": "rocketreach.co",
+      "hasAsset": true
+    },
+    {
+      "slug": "interzoid",
+      "name": "Interzoid",
+      "brandDomain": "interzoid.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "exist",
+      "name": "Exist",
+      "brandDomain": "exist.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "zenserp",
+      "name": "Zenserp",
+      "brandDomain": "zenserp.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "zoho_invoice",
+      "name": "Zoho Invoice",
+      "brandDomain": "zoho.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "stack_exchange",
+      "name": "Stack Exchange",
+      "brandDomain": "stackexchange.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "botbaba",
+      "name": "Botbaba",
+      "brandDomain": "botbaba.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "datadog",
+      "name": "Datadog",
+      "brandDomain": "datadoghq.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "waboxapp",
+      "name": "Waboxapp",
+      "brandDomain": "waboxapp.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "echtpost",
+      "name": "Echtpost",
+      "brandDomain": "echtpost.de",
+      "hasAsset": true
+    },
+    {
+      "slug": "_1password",
+      "name": "1password",
+      "brandDomain": "1password.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "_21risk",
+      "name": "21risk",
+      "brandDomain": "21risk.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "_2chat",
+      "name": "2chat",
+      "brandDomain": "2chat.co",
+      "hasAsset": true
+    },
+    {
+      "slug": "abstract",
+      "name": "Abstract",
+      "brandDomain": "abstractapi.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "abuselpdb",
+      "name": "AbuseIPDB",
+      "brandDomain": "abuseipdb.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "abyssale",
+      "name": "Abyssale",
+      "brandDomain": "abyssale.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "accredible_certificates",
+      "name": "Accredible certificates",
+      "brandDomain": "accredible.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "active_trail",
+      "name": "ActiveTrail",
+      "brandDomain": "activetrail.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "addressfinder",
+      "name": "Addressfinder",
+      "brandDomain": "addressfinder.com.au",
+      "hasAsset": true
+    },
+    {
+      "slug": "addresszen",
+      "name": "Addresszen",
+      "brandDomain": "addresszen.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "adrapid",
+      "name": "Adrapid",
+      "brandDomain": "adrapid.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "adyntel",
+      "name": "Adyntel",
+      "brandDomain": "adyntel.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "aeroleads",
+      "name": "Aeroleads",
+      "brandDomain": "aeroleads.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "affinda",
+      "name": "Affinda",
+      "brandDomain": "affinda.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "agent_mail",
+      "name": "Agent Mail",
+      "brandDomain": "agentmail.to",
+      "hasAsset": true
+    },
+    {
+      "slug": "agentql",
+      "name": "Agentql",
+      "brandDomain": "agentql.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "agenty",
+      "name": "Agenty",
+      "brandDomain": "agenty.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "agiled",
+      "name": "Agiled",
+      "brandDomain": "agiled.app",
+      "hasAsset": true
+    },
+    {
+      "slug": "agility_cms",
+      "name": "Agility CMS",
+      "brandDomain": "agilitycms.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "ai_ml_api",
+      "name": "AI/ML API",
+      "brandDomain": "aimlapi.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "aivoov",
+      "name": "Aivoov",
+      "brandDomain": "aivoov.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "algodocs",
+      "name": "Algodocs",
+      "brandDomain": "algodocs.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "algolia",
+      "name": "Algolia",
+      "brandDomain": "algolia.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "all_images_ai",
+      "name": "All Images AI",
+      "brandDomain": "all-images.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "alpaca",
+      "name": "Alpaca",
+      "brandDomain": "alpaca.markets",
+      "hasAsset": true
+    },
+    {
+      "slug": "alpha_vantage",
+      "name": "Alpha Vantage",
+      "brandDomain": "alphavantage.co",
+      "hasAsset": true
+    },
+    {
+      "slug": "alttext_ai",
+      "name": "AltText.ai",
+      "brandDomain": "alttext.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "amara",
+      "name": "Amara",
+      "brandDomain": "amara.org",
+      "hasAsset": true
+    },
+    {
+      "slug": "ambee",
+      "name": "Ambee",
+      "brandDomain": "api-dashboard.getambee.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "ambient_weather",
+      "name": "Ambient Weather",
+      "brandDomain": "ambientweather.net",
+      "hasAsset": true
+    },
+    {
+      "slug": "anchor_browser",
+      "name": "Anchor Browser",
+      "brandDomain": "anchorbrowser.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "anonyflow",
+      "name": "Anonyflow",
+      "brandDomain": "anonyflow.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "anthropic_administrator",
+      "name": "Anthropic Administrator",
+      "brandDomain": "console.anthropic.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "api_labz",
+      "name": "API Labz",
+      "brandDomain": "apilabz.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "api_ninjas",
+      "name": "API Ninjas",
+      "brandDomain": "api-ninjas.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "api_sports",
+      "name": "API-Sports",
+      "brandDomain": "api-sports.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "api_bible",
+      "name": "API.Bible",
+      "brandDomain": "scripture.api.bible",
+      "hasAsset": true
+    },
+    {
+      "slug": "api2pdf",
+      "name": "API2PDF",
+      "brandDomain": "portal.api2pdf.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "apiflash",
+      "name": "Apiflash",
+      "brandDomain": "apiflash.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "apify",
+      "name": "Apify",
+      "brandDomain": "apify.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "apify_mcp",
+      "name": "Apify MCP",
+      "brandDomain": "apify.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "apilio",
+      "name": "Apilio",
+      "brandDomain": "apilio.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "apipie_ai",
+      "name": "APIpie AI",
+      "brandDomain": "apipie.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "apiverve",
+      "name": "Apiverve",
+      "brandDomain": "apiverve.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "appcircle",
+      "name": "Appcircle",
+      "brandDomain": "appcircle.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "appointo",
+      "name": "Appointo",
+      "brandDomain": "appointo.me",
+      "hasAsset": true
+    },
+    {
+      "slug": "appveyor",
+      "name": "Appveyor",
+      "brandDomain": "appveyor.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "aryn",
+      "name": "Aryn",
+      "brandDomain": "aryn.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "ascora",
+      "name": "Ascora",
+      "brandDomain": "ascora.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "asin_data_api",
+      "name": "ASIN Data API",
+      "brandDomain": "asindataapi.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "astica_ai",
+      "name": "Astica AI",
+      "brandDomain": "astica.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "async_interview",
+      "name": "Async Interview",
+      "brandDomain": "asyncinterview.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "autobound",
+      "name": "Autobound",
+      "brandDomain": "app2.autobound.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "autom",
+      "name": "Autom",
+      "brandDomain": "autom.dev",
+      "hasAsset": true
+    },
+    {
+      "slug": "ayrshare",
+      "name": "Ayrshare",
+      "brandDomain": "ayrshare.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "backendless",
+      "name": "Backendless",
+      "brandDomain": "backendless.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "bart",
+      "name": "Bart",
+      "brandDomain": "bart.gov",
+      "hasAsset": true
+    },
+    {
+      "slug": "basecamp",
+      "name": "Basecamp",
+      "brandDomain": "basecamp.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "baselinker",
+      "name": "Baselinker",
+      "brandDomain": "baselinker.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "basin",
+      "name": "Basin",
+      "brandDomain": "usebasin.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "beaconchain",
+      "name": "beaconcha.in",
+      "brandDomain": "beaconcha.in",
+      "hasAsset": true
+    },
+    {
+      "slug": "beaconstac",
+      "name": "Beaconstac",
+      "brandDomain": "beaconstac.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "beamer",
+      "name": "Beamer",
+      "brandDomain": "getbeamer.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "bench",
+      "name": "Bench",
+      "brandDomain": "composio.dev",
+      "hasAsset": true
+    },
+    {
+      "slug": "benchmark_email",
+      "name": "Benchmark Email",
+      "brandDomain": "benchmarkemail.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "benzinga",
+      "name": "Benzinga",
+      "brandDomain": "benzinga.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "bestbuy",
+      "name": "Bestbuy",
+      "brandDomain": "developer.bestbuy.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "better_proposals",
+      "name": "Better Proposals",
+      "brandDomain": "betterproposals.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "better_stack",
+      "name": "Better Stack",
+      "brandDomain": "betterstack.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "bettercontact",
+      "name": "Bettercontact",
+      "brandDomain": "bettercontact.rocks",
+      "hasAsset": true
+    },
+    {
+      "slug": "bidsketch",
+      "name": "Bidsketch",
+      "brandDomain": "bidsketch.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "big_data_cloud",
+      "name": "BigDataCloud",
+      "brandDomain": "bigdatacloud.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "bigmailer",
+      "name": "Bigmailer",
+      "brandDomain": "bigmailer.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "bigml",
+      "name": "Bigml",
+      "brandDomain": "bigml.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "bigpicture_io",
+      "name": "BigPicture.io",
+      "brandDomain": "bigpicture.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "bitquery",
+      "name": "Bitquery",
+      "brandDomain": "bitquery.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "blazemeter",
+      "name": "Blazemeter",
+      "brandDomain": "blazemeter.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "blocknative",
+      "name": "Blocknative",
+      "brandDomain": "blocknative.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "boloforms",
+      "name": "Boloforms",
+      "brandDomain": "boloforms.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "bolt_iot",
+      "name": "Bolt Iot",
+      "brandDomain": "cloud.boltiot.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "bonsai",
+      "name": "Bonsai",
+      "brandDomain": "bonsai.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "bookingmood",
+      "name": "Bookingmood",
+      "brandDomain": "bookingmood.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "booqable",
+      "name": "Booqable",
+      "brandDomain": "booqable.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "botpress",
+      "name": "Botpress",
+      "brandDomain": "botpress.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "botsonic",
+      "name": "Botsonic",
+      "brandDomain": "botsonic.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "botstar",
+      "name": "Botstar",
+      "brandDomain": "botstar.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "bouncer",
+      "name": "Bouncer",
+      "brandDomain": "usebouncer.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "boxhero",
+      "name": "Boxhero",
+      "brandDomain": "boxhero-app.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "breathehr",
+      "name": "Breathe HR",
+      "brandDomain": "breathehr.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "breeze",
+      "name": "Breeze",
+      "brandDomain": "breeze.pm",
+      "hasAsset": true
+    },
+    {
+      "slug": "brightdata",
+      "name": "Bright Data",
+      "brandDomain": "brightdata.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "brilliant_directories",
+      "name": "Brilliant Directories",
+      "brandDomain": "brilliantdirectories.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "browserless",
+      "name": "Browserless",
+      "brandDomain": "browserless.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "btcpay_server",
+      "name": "BTCPay Server",
+      "brandDomain": "btcpayserver.org",
+      "hasAsset": true
+    },
+    {
+      "slug": "bugbug",
+      "name": "Bugbug",
+      "brandDomain": "bugbug.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "bugherd",
+      "name": "Bugherd",
+      "brandDomain": "bugherd.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "bugsnag",
+      "name": "Bugsnag",
+      "brandDomain": "bugsnag.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "buildkite",
+      "name": "Buildkite",
+      "brandDomain": "buildkite.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "builtwith",
+      "name": "BuiltWith",
+      "brandDomain": "builtwith.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "bunnycdn",
+      "name": "BunnyCDN",
+      "brandDomain": "bunny.net",
+      "hasAsset": true
+    },
+    {
+      "slug": "byteforms",
+      "name": "Byteforms",
+      "brandDomain": "forms.bytesuite.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "cabinpanda",
+      "name": "Cabinpanda",
+      "brandDomain": "cabinpanda.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "calendarhero",
+      "name": "CalendarHero",
+      "brandDomain": "calendarhero.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "callerapi",
+      "name": "Callerapi",
+      "brandDomain": "callerapi.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "callingly",
+      "name": "Callingly",
+      "brandDomain": "callingly.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "callpage",
+      "name": "Callpage",
+      "brandDomain": "callpage.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "campaign_cleaner",
+      "name": "Campaign Cleaner",
+      "brandDomain": "campaigncleaner.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "campayn",
+      "name": "Campayn",
+      "brandDomain": "campayn.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "canny",
+      "name": "Canny",
+      "brandDomain": "canny.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "capsule_crm",
+      "name": "Capsule CRM",
+      "brandDomain": "capsulecrm.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "carbone",
+      "name": "Carbone",
+      "brandDomain": "account.carbone.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "cardly",
+      "name": "Cardly",
+      "brandDomain": "card.ly",
+      "hasAsset": true
+    },
+    {
+      "slug": "castingwords",
+      "name": "Castingwords",
+      "brandDomain": "castingwords.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "cats",
+      "name": "Cats",
+      "brandDomain": "thecatapi.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "cdr_platform",
+      "name": "Cdr Platform",
+      "brandDomain": "cdrplatform.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "celigo",
+      "name": "Celigo",
+      "brandDomain": "celigo.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "census_bureau",
+      "name": "Census Bureau",
+      "brandDomain": "census.gov",
+      "hasAsset": true
+    },
+    {
+      "slug": "centralstationcrm",
+      "name": "CentralStationCRM",
+      "brandDomain": "centralstationcrm.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "certifier",
+      "name": "Certifier",
+      "brandDomain": "certifier.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "chaser",
+      "name": "Chaser",
+      "brandDomain": "chaserhq.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "chatbotkit",
+      "name": "Chatbotkit",
+      "brandDomain": "chatbotkit.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "chatfai",
+      "name": "Chatfai",
+      "brandDomain": "chatfai.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "cincopa",
+      "name": "Cincopa",
+      "brandDomain": "cincopa.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "circleci",
+      "name": "CircleCI",
+      "brandDomain": "circleci.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "claid_ai",
+      "name": "Claid.ai",
+      "brandDomain": "claid.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "classmarker",
+      "name": "Classmarker",
+      "brandDomain": "classmarker.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "clearout",
+      "name": "Clearout",
+      "brandDomain": "clearout.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "clickhouse",
+      "name": "ClickHouse",
+      "brandDomain": "clickhouse.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "clickmeeting",
+      "name": "Clickmeeting",
+      "brandDomain": "clickmeeting.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "clicksend",
+      "name": "ClickSend",
+      "brandDomain": "clicksend.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "clientary",
+      "name": "Clientary",
+      "brandDomain": "clientary.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "clockify",
+      "name": "Clockify",
+      "brandDomain": "clockify.me",
+      "hasAsset": true
+    },
+    {
+      "slug": "cloudcart",
+      "name": "Cloudcart",
+      "brandDomain": "cloudcart.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "cloudconvert",
+      "name": "CloudConvert",
+      "brandDomain": "cloudconvert.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "cloudflare_api_key",
+      "name": "Cloudflare Api Key",
+      "brandDomain": "cloudflare.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "cloudflare_browser_rendering",
+      "name": "Cloudflare Browser Rendering",
+      "brandDomain": "developers.cloudflare.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "cloudinary",
+      "name": "Cloudinary",
+      "brandDomain": "cloudinary.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "cloudlayer",
+      "name": "Cloudlayer",
+      "brandDomain": "cloudlayer.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "cloudpress",
+      "name": "Cloudpress",
+      "brandDomain": "usecloudpress.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "coassemble",
+      "name": "Coassemble",
+      "brandDomain": "coassemble.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "codacy",
+      "name": "Codacy",
+      "brandDomain": "codacy.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "codemagic",
+      "name": "Codemagic",
+      "brandDomain": "codemagic.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "codereadr",
+      "name": "Codereadr",
+      "brandDomain": "codereadr.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "cody",
+      "name": "Cody",
+      "brandDomain": "meetcody.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "coinmarketcap",
+      "name": "CoinMarketCap",
+      "brandDomain": "coinmarketcap.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "coinranking",
+      "name": "Coinranking",
+      "brandDomain": "coinranking.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "college_football_data",
+      "name": "College Football Data",
+      "brandDomain": "collegefootballdata.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "commcare",
+      "name": "CommCare",
+      "brandDomain": "dimagi.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "companyenrich",
+      "name": "Companyenrich",
+      "brandDomain": "companyenrich.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "connecteam",
+      "name": "Connecteam",
+      "brandDomain": "connecteam.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "constant_contact",
+      "name": "Constant Contact",
+      "brandDomain": "constantcontact.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "contentful_graphql",
+      "name": "Contentful Graphql",
+      "brandDomain": "contentful.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "context7_mcp",
+      "name": "Context7 MCP",
+      "brandDomain": "context7.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "control_d",
+      "name": "Control D",
+      "brandDomain": "controld.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "conversion_tools",
+      "name": "Conversion Tools",
+      "brandDomain": "conversiontools.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "convertapi",
+      "name": "Convertapi",
+      "brandDomain": "convertapi.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "convex",
+      "name": "Convex",
+      "brandDomain": "convex.dev",
+      "hasAsset": true
+    },
+    {
+      "slug": "conveyor",
+      "name": "Conveyor",
+      "brandDomain": "conveyor.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "convolo_ai",
+      "name": "Convolo AI",
+      "brandDomain": "convolo.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "corrently",
+      "name": "Corrently",
+      "brandDomain": "console.corrently.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "countdown_api",
+      "name": "Countdown API",
+      "brandDomain": "countdownapi.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "coupa",
+      "name": "Coupa",
+      "brandDomain": "coupa.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "craftmypdf",
+      "name": "Craftmypdf",
+      "brandDomain": "craftmypdf.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "crowdin",
+      "name": "Crowdin",
+      "brandDomain": "crowdin.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "crowterminal",
+      "name": "CrowTerminal",
+      "brandDomain": "crowterminal.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "cults",
+      "name": "Cults",
+      "brandDomain": "cults3d.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "curated",
+      "name": "Curated",
+      "brandDomain": "curated.co",
+      "hasAsset": true
+    },
+    {
+      "slug": "currencyscoop",
+      "name": "CurrencyScoop",
+      "brandDomain": "currencybeacon.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "currents_api",
+      "name": "Currents API",
+      "brandDomain": "currentsapi.services",
+      "hasAsset": true
+    },
+    {
+      "slug": "cursor",
+      "name": "Cursor",
+      "brandDomain": "cursor.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "customerio",
+      "name": "Customer.io",
+      "brandDomain": "customer.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "customgpt",
+      "name": "Customgpt",
+      "brandDomain": "customgpt.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "customjs",
+      "name": "Customjs",
+      "brandDomain": "customjs.space",
+      "hasAsset": true
+    },
+    {
+      "slug": "cutt_ly",
+      "name": "Cutt.ly",
+      "brandDomain": "cutt.ly",
+      "hasAsset": true
+    },
+    {
+      "slug": "dadata_ru",
+      "name": "DaData.ru",
+      "brandDomain": "dadata.ru",
+      "hasAsset": true
+    },
+    {
+      "slug": "daffy",
+      "name": "Daffy",
+      "brandDomain": "daffy.org",
+      "hasAsset": true
+    },
+    {
+      "slug": "dart",
+      "name": "Dart",
+      "brandDomain": "itsdart.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "data247",
+      "name": "Data247",
+      "brandDomain": "data247.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "databox",
+      "name": "Databox",
+      "brandDomain": "databox.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "databricks",
+      "name": "Databricks",
+      "brandDomain": "databricks.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "dataforseo",
+      "name": "Dataforseo",
+      "brandDomain": "dataforseo.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "datascope",
+      "name": "Datascope",
+      "brandDomain": "mydatascope.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "daytona",
+      "name": "Daytona",
+      "brandDomain": "daytona.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "deadline_funnel",
+      "name": "Deadline Funnel",
+      "brandDomain": "deadlinefunnel.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "deepgram",
+      "name": "Deepgram",
+      "brandDomain": "deepgram.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "deepimage",
+      "name": "DeepImage",
+      "brandDomain": "deep-image.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "deepseek",
+      "name": "DeepSeek",
+      "brandDomain": "deepseek.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "deepwiki_mcp",
+      "name": "DeepWiki MCP",
+      "brandDomain": "deepwiki.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "delighted",
+      "name": "Delighted",
+      "brandDomain": "delighted.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "deployhq",
+      "name": "DeployHQ",
+      "brandDomain": "deployhq.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "desktime",
+      "name": "DeskTime",
+      "brandDomain": "desktime.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "detrack",
+      "name": "Detrack",
+      "brandDomain": "detrack.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "devto",
+      "name": "DEV Community",
+      "brandDomain": "dev.to",
+      "hasAsset": true
+    },
+    {
+      "slug": "devin_mcp",
+      "name": "Devin MCP",
+      "brandDomain": "devin.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "dialmycalls",
+      "name": "Dialmycalls",
+      "brandDomain": "dialmycalls.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "dictionary_api",
+      "name": "Dictionary Api",
+      "brandDomain": "dictionaryapi.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "diffbot",
+      "name": "Diffbot",
+      "brandDomain": "diffbot.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "digital_ocean",
+      "name": "DigitalOcean",
+      "brandDomain": "digitalocean.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "dnsfilter",
+      "name": "Dnsfilter",
+      "brandDomain": "dnsfilter.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "dock_certs",
+      "name": "Dock Certs",
+      "brandDomain": "dock.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "docker_hub",
+      "name": "Docker Hub",
+      "brandDomain": "hub.docker.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "docnify",
+      "name": "Docnify",
+      "brandDomain": "docnify.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "docparser",
+      "name": "Docparser",
+      "brandDomain": "docparser.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "docraptor",
+      "name": "DocRaptor",
+      "brandDomain": "docraptor.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "docsautomator",
+      "name": "Docsautomator",
+      "brandDomain": "docsautomator.co",
+      "hasAsset": true
+    },
+    {
+      "slug": "docsbot_ai",
+      "name": "DocsBot AI",
+      "brandDomain": "docsbot.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "docsumo",
+      "name": "Docsumo",
+      "brandDomain": "docsumo.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "docugenerate",
+      "name": "Docugenerate",
+      "brandDomain": "docugenerate.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "documenso",
+      "name": "Documenso",
+      "brandDomain": "documenso.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "documint",
+      "name": "Documint",
+      "brandDomain": "documint.me",
+      "hasAsset": true
+    },
+    {
+      "slug": "docupilot",
+      "name": "Docupilot",
+      "brandDomain": "docupilot.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "docupost",
+      "name": "Docupost",
+      "brandDomain": "docupost.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "docuseal",
+      "name": "DocuSeal",
+      "brandDomain": "docuseal.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "doppler",
+      "name": "Doppler",
+      "brandDomain": "doppler.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "doppler_marketing_automation",
+      "name": "Doppler Marketing Automation",
+      "brandDomain": "fromdoppler.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "doppler_secretops",
+      "name": "Doppler SecretOps",
+      "brandDomain": "doppler.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "dotsimple",
+      "name": "Dotsimple",
+      "brandDomain": "dotsimple.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "dovetail",
+      "name": "Dovetail",
+      "brandDomain": "dovetail.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "dpd2",
+      "name": "Dpd2",
+      "brandDomain": "getdpd.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "draftable",
+      "name": "Draftable",
+      "brandDomain": "draftable.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "dreamstudio",
+      "name": "Dreamstudio",
+      "brandDomain": "dreamstudio.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "dripcel",
+      "name": "Dripcel",
+      "brandDomain": "dripcel.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "dromo",
+      "name": "Dromo",
+      "brandDomain": "dromo.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "dropcontact",
+      "name": "Dropcontact",
+      "brandDomain": "dropcontact.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "dub",
+      "name": "Dub",
+      "brandDomain": "dub.co",
+      "hasAsset": true
+    },
+    {
+      "slug": "dungeon_fighter_online",
+      "name": "Dungeon Fighter Online",
+      "brandDomain": "dfoneople.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "dynapictures",
+      "name": "Dynapictures",
+      "brandDomain": "dynapictures.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "e2b",
+      "name": "E2b",
+      "brandDomain": "e2b.dev",
+      "hasAsset": true
+    },
+    {
+      "slug": "eagle_doc",
+      "name": "Eagle doc",
+      "brandDomain": "eagle-doc.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "ecologi",
+      "name": "Ecologi",
+      "brandDomain": "ecologi.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "egnyte",
+      "name": "Egnyte",
+      "brandDomain": "egnyte.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "elasticsearch",
+      "name": "Elasticsearch",
+      "brandDomain": "elastic.co",
+      "hasAsset": true
+    },
+    {
+      "slug": "elevenreader",
+      "name": "Elevenreader",
+      "brandDomain": "elevenlabs.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "elorus",
+      "name": "Elorus",
+      "brandDomain": "elorus.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "emailable",
+      "name": "Emailable",
+      "brandDomain": "emailable.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "emaillistverify",
+      "name": "Emaillistverify",
+      "brandDomain": "emaillistverify.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "emailoctopus",
+      "name": "EmailOctopus",
+      "brandDomain": "emailoctopus.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "emelia",
+      "name": "Emelia",
+      "brandDomain": "emelia.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "encodian",
+      "name": "Encodian",
+      "brandDomain": "encodian.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "endorsal",
+      "name": "Endorsal",
+      "brandDomain": "endorsal.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "engage",
+      "name": "Engage",
+      "brandDomain": "engage.so",
+      "hasAsset": true
+    },
+    {
+      "slug": "enginemailer",
+      "name": "Enginemailer",
+      "brandDomain": "enginemailer.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "enigma",
+      "name": "Enigma",
+      "brandDomain": "enigma.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "eodhd_apis",
+      "name": "EODHD APIs",
+      "brandDomain": "eodhd.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "erpnext",
+      "name": "Erpnext",
+      "brandDomain": "erpnext.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "esignatures_io",
+      "name": "eSignatures.io",
+      "brandDomain": "esignatures.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "espocrm",
+      "name": "Espocrm",
+      "brandDomain": "espocrm.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "esputnik",
+      "name": "Esputnik",
+      "brandDomain": "esputnik.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "etermin",
+      "name": "Etermin",
+      "brandDomain": "etermin.net",
+      "hasAsset": true
+    },
+    {
+      "slug": "evenium",
+      "name": "Evenium",
+      "brandDomain": "corp.evenium.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "eventee",
+      "name": "Eventee",
+      "brandDomain": "eventee.co",
+      "hasAsset": true
+    },
+    {
+      "slug": "eventzilla",
+      "name": "Eventzilla",
+      "brandDomain": "eventzilla.net",
+      "hasAsset": true
+    },
+    {
+      "slug": "everhour",
+      "name": "Everhour",
+      "brandDomain": "everhour.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "eversign",
+      "name": "Eversign",
+      "brandDomain": "eversign.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "excel",
+      "name": "Excel",
+      "brandDomain": "excel.cloud.microsoft",
+      "hasAsset": true
+    },
+    {
+      "slug": "expofp",
+      "name": "Expofp",
+      "brandDomain": "expofp.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "extracta_ai",
+      "name": "Extracta.ai",
+      "brandDomain": "extracta.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "faceup",
+      "name": "Faceup",
+      "brandDomain": "faceup.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "fal_ai",
+      "name": "Fal.ai",
+      "brandDomain": "fal.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "faraday",
+      "name": "Faraday",
+      "brandDomain": "faraday.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "fathom",
+      "name": "Fathom",
+      "brandDomain": "fathom.video",
+      "hasAsset": true
+    },
+    {
+      "slug": "feathery",
+      "name": "Feathery",
+      "brandDomain": "feathery.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "felt",
+      "name": "Felt",
+      "brandDomain": "felt.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "fibery",
+      "name": "Fibery",
+      "brandDomain": "fibery.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "fidel_api",
+      "name": "Fidel API",
+      "brandDomain": "fidelapi.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "files_com",
+      "name": "Files.com",
+      "brandDomain": "files.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "fillout_forms",
+      "name": "Fillout Forms",
+      "brandDomain": "fillout.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "findymail",
+      "name": "Findymail",
+      "brandDomain": "findymail.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "finerworks",
+      "name": "Finerworks",
+      "brandDomain": "finerworks.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "fingertip",
+      "name": "Fingertip",
+      "brandDomain": "fingertip.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "finmei",
+      "name": "Finmei",
+      "brandDomain": "finmei.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "fireberry",
+      "name": "Fireberry",
+      "brandDomain": "fireberry.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "firmao",
+      "name": "Firmao",
+      "brandDomain": "firmao.net",
+      "hasAsset": true
+    },
+    {
+      "slug": "fixer",
+      "name": "Fixer",
+      "brandDomain": "fixer.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "fixer_io",
+      "name": "Fixer.io",
+      "brandDomain": "fixer.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "flexisign",
+      "name": "Flexisign",
+      "brandDomain": "flexisign.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "flowiseai",
+      "name": "Flowiseai",
+      "brandDomain": "flowiseai.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "fluxguard",
+      "name": "Fluxguard",
+      "brandDomain": "fluxguard.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "fly",
+      "name": "Fly",
+      "brandDomain": "fly.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "folk",
+      "name": "Folk",
+      "brandDomain": "folk.app",
+      "hasAsset": true
+    },
+    {
+      "slug": "follow_up_boss",
+      "name": "Follow Up Boss",
+      "brandDomain": "followupboss.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "forcemanager",
+      "name": "Forcemanager",
+      "brandDomain": "forcemanager.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "formbricks",
+      "name": "Formbricks",
+      "brandDomain": "formbricks.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "formdesk",
+      "name": "Formdesk",
+      "brandDomain": "formdesk.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "fraudlabs_pro",
+      "name": "FraudLabs Pro",
+      "brandDomain": "fraudlabspro.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "freeagent",
+      "name": "Freeagent",
+      "brandDomain": "freeagent.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "freshservice",
+      "name": "Freshservice",
+      "brandDomain": "freshworks.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "fullenrich",
+      "name": "Fullenrich",
+      "brandDomain": "fullenrich.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "gagelist",
+      "name": "Gagelist",
+      "brandDomain": "gagelist.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "gamma",
+      "name": "Gamma",
+      "brandDomain": "gamma.app",
+      "hasAsset": true
+    },
+    {
+      "slug": "gan_ai",
+      "name": "Gan.AI",
+      "brandDomain": "gan.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "gatherup",
+      "name": "Gatherup",
+      "brandDomain": "gatherup.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "gemini",
+      "name": "Gemini",
+      "brandDomain": "ai.google.dev",
+      "hasAsset": true
+    },
+    {
+      "slug": "gender_api",
+      "name": "Gender API",
+      "brandDomain": "gender-api.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "genderapi_io",
+      "name": "GenderAPI.io",
+      "brandDomain": "genderapi.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "genderize",
+      "name": "Genderize",
+      "brandDomain": "genderize.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "geoapify",
+      "name": "Geoapify",
+      "brandDomain": "geoapify.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "geocodio",
+      "name": "Geocodio",
+      "brandDomain": "geocod.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "geokeo",
+      "name": "Geokeo",
+      "brandDomain": "geokeo.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "getform",
+      "name": "Getform",
+      "brandDomain": "getform.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "getprospect",
+      "name": "Getprospect",
+      "brandDomain": "getprospect.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "gift_up",
+      "name": "Gift Up!",
+      "brandDomain": "giftup.app",
+      "hasAsset": true
+    },
+    {
+      "slug": "gigasheet",
+      "name": "Gigasheet",
+      "brandDomain": "gigasheet.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "giphy",
+      "name": "Giphy",
+      "brandDomain": "developers.giphy.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "gist",
+      "name": "Gist",
+      "brandDomain": "gist.github.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "gitea",
+      "name": "Gitea",
+      "brandDomain": "gitea.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "gitlab",
+      "name": "GitLab",
+      "brandDomain": "about.gitlab.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "givebutter",
+      "name": "Givebutter",
+      "brandDomain": "givebutter.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "gladia",
+      "name": "Gladia",
+      "brandDomain": "gladia.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "gleap",
+      "name": "Gleap",
+      "brandDomain": "gleap.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "globalping",
+      "name": "Globalping",
+      "brandDomain": "globalping.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "godial",
+      "name": "Godial",
+      "brandDomain": "godial.cc",
+      "hasAsset": true
+    },
+    {
+      "slug": "goodbits",
+      "name": "Goodbits",
+      "brandDomain": "goodbits.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "goody",
+      "name": "Goody",
+      "brandDomain": "ongoody.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "google_address_validation",
+      "name": "Google Address Validation",
+      "brandDomain": "developers.google.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "google_admin",
+      "name": "Google Admin",
+      "brandDomain": "admin.google.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "google_chat",
+      "name": "Google Chat",
+      "brandDomain": "chat.google.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "google_classroom",
+      "name": "Google Classroom",
+      "brandDomain": "classroom.google.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "google_cloud_vision",
+      "name": "Google Cloud Vision",
+      "brandDomain": "cloud.google.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "google_search_console",
+      "name": "Google Search Console",
+      "brandDomain": "search.google.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "googleslides",
+      "name": "Google Slides",
+      "brandDomain": "docs.google.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "googlecontacts",
+      "name": "Googlecontacts",
+      "brandDomain": "contacts.google.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "googleforms",
+      "name": "Googleforms",
+      "brandDomain": "forms.google.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "gosquared",
+      "name": "Gosquared",
+      "brandDomain": "gosquared.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "grafana",
+      "name": "Grafana",
+      "brandDomain": "grafana.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "grafbase",
+      "name": "Grafbase",
+      "brandDomain": "grafbase.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "granola_mcp",
+      "name": "Granola MCP",
+      "brandDomain": "granola.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "graphhopper",
+      "name": "Graphhopper",
+      "brandDomain": "graphhopper.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "greenhouse",
+      "name": "Greenhouse",
+      "brandDomain": "greenhouse.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "griptape",
+      "name": "Griptape",
+      "brandDomain": "griptape.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "grist",
+      "name": "Grist",
+      "brandDomain": "getgrist.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "groqcloud",
+      "name": "GroqCloud",
+      "brandDomain": "console.groq.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "gtmetrix",
+      "name": "GTmetrix",
+      "brandDomain": "gtmetrix.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "gusto",
+      "name": "Gusto",
+      "brandDomain": "gusto.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "habitica",
+      "name": "Habitica",
+      "brandDomain": "habitica.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "handwrytten",
+      "name": "Handwrytten",
+      "brandDomain": "handwrytten.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "happy_scribe",
+      "name": "Happy Scribe",
+      "brandDomain": "happyscribe.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "hashnode",
+      "name": "Hashnode",
+      "brandDomain": "hashnode.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "headout",
+      "name": "Headout",
+      "brandDomain": "headout.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "heartbeat",
+      "name": "Heartbeat",
+      "brandDomain": "heartbeat.chat",
+      "hasAsset": true
+    },
+    {
+      "slug": "helloleads",
+      "name": "Helloleads",
+      "brandDomain": "helloleads.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "help_scout",
+      "name": "Help Scout",
+      "brandDomain": "helpscout.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "helpdesk",
+      "name": "Helpdesk",
+      "brandDomain": "helpdesk.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "helpwise",
+      "name": "Helpwise",
+      "brandDomain": "helpwise.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "here",
+      "name": "Here",
+      "brandDomain": "here.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "hex",
+      "name": "Hex",
+      "brandDomain": "hex.tech",
+      "hasAsset": true
+    },
+    {
+      "slug": "heyreach",
+      "name": "Heyreach",
+      "brandDomain": "heyreach.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "heyy",
+      "name": "Heyy",
+      "brandDomain": "heyy.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "heyzine",
+      "name": "Heyzine",
+      "brandDomain": "heyzine.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "highergov",
+      "name": "Highergov",
+      "brandDomain": "highergov.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "honeybadger",
+      "name": "Honeybadger",
+      "brandDomain": "honeybadger.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "honeyhive",
+      "name": "Honeyhive",
+      "brandDomain": "honeyhive.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "hookdeck",
+      "name": "Hookdeck",
+      "brandDomain": "hookdeck.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "hostinger",
+      "name": "Hostinger",
+      "brandDomain": "hostinger.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "hotspotsystem",
+      "name": "Hotspotsystem",
+      "brandDomain": "hotspotsystem.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "html_to_image",
+      "name": "HTML to Image",
+      "brandDomain": "html2img.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "hub_planner",
+      "name": "Hub Planner",
+      "brandDomain": "hubplanner.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "hugging_face",
+      "name": "Hugging Face",
+      "brandDomain": "huggingface.co",
+      "hasAsset": true
+    },
+    {
+      "slug": "humanitix",
+      "name": "Humanitix",
+      "brandDomain": "humanitix.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "hunter",
+      "name": "Hunter",
+      "brandDomain": "hunter.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "hypeauditor",
+      "name": "Hypeauditor",
+      "brandDomain": "hypeauditor.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "hyperbrowser",
+      "name": "Hyperbrowser",
+      "brandDomain": "hyperbrowser.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "hyperise",
+      "name": "Hyperise",
+      "brandDomain": "hyperise.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "hystruct",
+      "name": "Hystruct",
+      "brandDomain": "hystruct.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "ibm_x_force_exchange",
+      "name": "IBM X-Force Exchange",
+      "brandDomain": "exchange.xforce.ibmcloud.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "icypeas",
+      "name": "Icypeas",
+      "brandDomain": "icypeas.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "identitycheck",
+      "name": "Identitycheck",
+      "brandDomain": "stackgo.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "ignisign",
+      "name": "Ignisign",
+      "brandDomain": "console.ignisign.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "imagekit_io",
+      "name": "ImageKit",
+      "brandDomain": "imagekit.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "imagior",
+      "name": "Imagior",
+      "brandDomain": "imagior.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "imejis_io",
+      "name": "Imejis.io",
+      "brandDomain": "imejis.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "imgbb",
+      "name": "ImgBB",
+      "brandDomain": "imgbb.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "imgix",
+      "name": "Imgix",
+      "brandDomain": "imgix.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "incident_io",
+      "name": "incident.io",
+      "brandDomain": "incident.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "influxdb_cloud",
+      "name": "InfluxDB Cloud",
+      "brandDomain": "cloud2.influxdata.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "insighto_ai",
+      "name": "Insighto.ai",
+      "brandDomain": "insighto.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "instacart",
+      "name": "Instacart",
+      "brandDomain": "instacart.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "instagram",
+      "name": "Instagram",
+      "brandDomain": "instagram.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "instantly",
+      "name": "Instantly",
+      "brandDomain": "instantly.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "intelliprint",
+      "name": "Intelliprint",
+      "brandDomain": "intelliprint.net",
+      "hasAsset": true
+    },
+    {
+      "slug": "ip2location",
+      "name": "Ip2Location",
+      "brandDomain": "ip2location.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "ip2location_io",
+      "name": "IP2Location.io",
+      "brandDomain": "ip2location.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "ip2proxy",
+      "name": "Ip2Proxy",
+      "brandDomain": "ip2location.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "ip2whois",
+      "name": "Ip2Whois",
+      "brandDomain": "ip2whois.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "ipdata_co",
+      "name": "Ipdata.co",
+      "brandDomain": "dashboard.ipdata.co",
+      "hasAsset": true
+    },
+    {
+      "slug": "ipinfo_io",
+      "name": "Ipinfo.io",
+      "brandDomain": "ipinfo.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "iqair_airvisual",
+      "name": "Iqair Airvisual",
+      "brandDomain": "dashboard.iqair.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "iterable",
+      "name": "Iterable",
+      "brandDomain": "iterable.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "jigsawstack",
+      "name": "Jigsawstack",
+      "brandDomain": "jigsawstack.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "jobnimbus",
+      "name": "JobNimbus",
+      "brandDomain": "jobnimbus.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "jotform",
+      "name": "Jotform",
+      "brandDomain": "jotform.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "jumpcloud",
+      "name": "JumpCloud",
+      "brandDomain": "jumpcloud.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "kadoa",
+      "name": "Kadoa",
+      "brandDomain": "kadoa.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "kaggle",
+      "name": "Kaggle",
+      "brandDomain": "kaggle.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "kaleido",
+      "name": "Kaleido",
+      "brandDomain": "kaleido.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "kanbanize",
+      "name": "Kanbanize",
+      "brandDomain": "kanbanize.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "keen_io",
+      "name": "Keen.io",
+      "brandDomain": "keen.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "keyword",
+      "name": "Keyword",
+      "brandDomain": "keyword.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "kibana",
+      "name": "Kibana",
+      "brandDomain": "elastic.co",
+      "hasAsset": true
+    },
+    {
+      "slug": "kickbox",
+      "name": "Kickbox",
+      "brandDomain": "kickbox.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "kieai",
+      "name": "Kieai",
+      "brandDomain": "kie.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "kit",
+      "name": "Kit",
+      "brandDomain": "kit.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "klazify",
+      "name": "Klazify",
+      "brandDomain": "klazify.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "knack",
+      "name": "Knack",
+      "brandDomain": "knack.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "ko_fi",
+      "name": "Ko-fi",
+      "brandDomain": "ko-fi.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "kontent_ai",
+      "name": "Kontent.ai",
+      "brandDomain": "kontent.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "kraken_io",
+      "name": "Kraken.io",
+      "brandDomain": "kraken.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "l2s",
+      "name": "L2s",
+      "brandDomain": "l2s.is",
+      "hasAsset": true
+    },
+    {
+      "slug": "lagrowthmachine",
+      "name": "La Growth Machine",
+      "brandDomain": "lagrowthmachine.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "labs64_netlicensing",
+      "name": "Labs64 NetLicensing",
+      "brandDomain": "netlicensing.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "landbot",
+      "name": "Landbot",
+      "brandDomain": "landbot.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "langbase",
+      "name": "Langbase",
+      "brandDomain": "langbase.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "laposta",
+      "name": "Laposta",
+      "brandDomain": "laposta.nl",
+      "hasAsset": true
+    },
+    {
+      "slug": "leadboxer",
+      "name": "LeadBoxer",
+      "brandDomain": "leadboxer.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "leadfeeder",
+      "name": "Leadfeeder",
+      "brandDomain": "leadfeeder.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "leadiq",
+      "name": "LeadIQ",
+      "brandDomain": "leadiq.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "leadoku",
+      "name": "Leadoku",
+      "brandDomain": "leadoku.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "leexi",
+      "name": "Leexi",
+      "brandDomain": "leexi.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "leiga",
+      "name": "Leiga",
+      "brandDomain": "leiga.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "lemlist",
+      "name": "Lemlist",
+      "brandDomain": "lemlist.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "lemon_squeezy",
+      "name": "Lemon Squeezy",
+      "brandDomain": "lemonsqueezy.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "lessonspace",
+      "name": "Lessonspace",
+      "brandDomain": "thelessonspace.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "leverly",
+      "name": "Leverly",
+      "brandDomain": "leverly.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "linguapop",
+      "name": "Linguapop",
+      "brandDomain": "linguapop.eu",
+      "hasAsset": true
+    },
+    {
+      "slug": "linkedin_ads",
+      "name": "Linkedin Ads",
+      "brandDomain": "linkedin.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "linkly",
+      "name": "Linkly",
+      "brandDomain": "linklyhq.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "listclean",
+      "name": "Listclean",
+      "brandDomain": "listclean.xyz",
+      "hasAsset": true
+    },
+    {
+      "slug": "livesession",
+      "name": "Livesession",
+      "brandDomain": "livesession.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "llmwhisperer",
+      "name": "LLMWhisperer",
+      "brandDomain": "unstract.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "lob",
+      "name": "Lob",
+      "brandDomain": "lob.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "lodgify",
+      "name": "Lodgify",
+      "brandDomain": "lodgify.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "logo_dev",
+      "name": "Logo.dev",
+      "brandDomain": "logo.dev",
+      "hasAsset": true
+    },
+    {
+      "slug": "loomio",
+      "name": "Loomio",
+      "brandDomain": "loomio.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "loops_so",
+      "name": "Loops.so",
+      "brandDomain": "loops.so",
+      "hasAsset": true
+    },
+    {
+      "slug": "loyverse",
+      "name": "Loyverse",
+      "brandDomain": "loyverse.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "lusha",
+      "name": "Lusha",
+      "brandDomain": "lusha.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "magnetic",
+      "name": "Magnetic",
+      "brandDomain": "magnetic.app",
+      "hasAsset": true
+    },
+    {
+      "slug": "mailbluster",
+      "name": "MailBluster",
+      "brandDomain": "mailbluster.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "mailboxlayer",
+      "name": "Mailboxlayer",
+      "brandDomain": "mailboxlayer.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "mailcheck",
+      "name": "Mailcheck",
+      "brandDomain": "usercheck.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "mailcoach",
+      "name": "Mailcoach",
+      "brandDomain": "mailcoach.app",
+      "hasAsset": true
+    },
+    {
+      "slug": "mailercloud",
+      "name": "Mailercloud",
+      "brandDomain": "mailercloud.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "mailersend",
+      "name": "MailerSend",
+      "brandDomain": "mailersend.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "mails_so",
+      "name": "Mails.so",
+      "brandDomain": "mails.so",
+      "hasAsset": true
+    },
+    {
+      "slug": "mailsoftly",
+      "name": "Mailsoftly",
+      "brandDomain": "mailsoftly.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "mailtrap",
+      "name": "Mailtrap",
+      "brandDomain": "mailtrap.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "make",
+      "name": "Make",
+      "brandDomain": "make.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "manus",
+      "name": "Manus",
+      "brandDomain": "manus.im",
+      "hasAsset": true
+    },
+    {
+      "slug": "mapbox",
+      "name": "Mapbox",
+      "brandDomain": "mapbox.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "mapulus",
+      "name": "Mapulus",
+      "brandDomain": "mapulus.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "marketstack",
+      "name": "Marketstack",
+      "brandDomain": "marketstack.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "matterport",
+      "name": "Matterport",
+      "brandDomain": "matterport.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "maxio",
+      "name": "Maxio",
+      "brandDomain": "maxio.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "melo",
+      "name": "Melo",
+      "brandDomain": "melo.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "mem",
+      "name": "Mem",
+      "brandDomain": "mem.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "memberspot",
+      "name": "Memberspot",
+      "brandDomain": "memberspot.de",
+      "hasAsset": true
+    },
+    {
+      "slug": "memberstack",
+      "name": "Memberstack",
+      "brandDomain": "memberstack.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "membervault",
+      "name": "Membervault",
+      "brandDomain": "membervault.co",
+      "hasAsset": true
+    },
+    {
+      "slug": "mercury_mcp",
+      "name": "Mercury MCP",
+      "brandDomain": "mercury.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "metabase",
+      "name": "Metabase",
+      "brandDomain": "metabase.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "metaphor",
+      "name": "Metaphor",
+      "brandDomain": "metaphor.systems",
+      "hasAsset": true
+    },
+    {
+      "slug": "mezmo",
+      "name": "Mezmo",
+      "brandDomain": "mezmo.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "onenote",
+      "name": "Microsoft OneNote",
+      "brandDomain": "onenote.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "microsoft_power_bi",
+      "name": "Microsoft Power Bi",
+      "brandDomain": "powerbi.microsoft.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "minerstat",
+      "name": "Minerstat",
+      "brandDomain": "minerstat.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "missive",
+      "name": "Missive",
+      "brandDomain": "missiveapp.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "mistral_ai",
+      "name": "Mistral AI",
+      "brandDomain": "console.mistral.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "mixmax",
+      "name": "Mixmax",
+      "brandDomain": "mixmax.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "mobbin_mcp",
+      "name": "Mobbin MCP",
+      "brandDomain": "mobbin.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "moco",
+      "name": "Moco",
+      "brandDomain": "mocoapp.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "modelry",
+      "name": "Modelry",
+      "brandDomain": "modelry.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "monday_mcp",
+      "name": "Monday MCP",
+      "brandDomain": "monday.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "moneybird",
+      "name": "Moneybird",
+      "brandDomain": "moneybird.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "moonclerk",
+      "name": "Moonclerk",
+      "brandDomain": "moonclerk.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "moosend",
+      "name": "Moosend",
+      "brandDomain": "moosend.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "motion",
+      "name": "Motion",
+      "brandDomain": "usemotion.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "msg91",
+      "name": "Msg91",
+      "brandDomain": "control.msg91.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "mx_technologies",
+      "name": "MX Technologies",
+      "brandDomain": "mx.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "mx_toolbox",
+      "name": "MXToolbox",
+      "brandDomain": "mxtoolbox.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "nango",
+      "name": "Nango",
+      "brandDomain": "nango.dev",
+      "hasAsset": true
+    },
+    {
+      "slug": "nano_nets",
+      "name": "Nanonets",
+      "brandDomain": "nanonets.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "nasa",
+      "name": "Nasa",
+      "brandDomain": "nasa.gov",
+      "hasAsset": true
+    },
+    {
+      "slug": "nasdaq",
+      "name": "Nasdaq",
+      "brandDomain": "data.nasdaq.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "needle",
+      "name": "Needle",
+      "brandDomain": "needle.app",
+      "hasAsset": true
+    },
+    {
+      "slug": "neo4j",
+      "name": "Neo4J",
+      "brandDomain": "neo4j.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "nethunt_crm",
+      "name": "NetHunt CRM",
+      "brandDomain": "nethunt.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "neuronwriter",
+      "name": "Neuronwriter",
+      "brandDomain": "neuronwriter.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "neutrino",
+      "name": "Neutrino",
+      "brandDomain": "neutrinoapi.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "neverbounce",
+      "name": "NeverBounce",
+      "brandDomain": "neverbounce.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "new_relic",
+      "name": "New Relic",
+      "brandDomain": "newrelic.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "news_api",
+      "name": "NewsAPI",
+      "brandDomain": "newsapi.org",
+      "hasAsset": true
+    },
+    {
+      "slug": "nextdns",
+      "name": "Nextdns",
+      "brandDomain": "nextdns.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "niftyimages",
+      "name": "Niftyimages",
+      "brandDomain": "niftyimages.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "ninox",
+      "name": "Ninox",
+      "brandDomain": "ninox.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "nocodb",
+      "name": "NocoDB",
+      "brandDomain": "nocodb.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "nocrm_io",
+      "name": "NoCRM.io",
+      "brandDomain": "nocrm.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "northflank",
+      "name": "Northflank",
+      "brandDomain": "northflank.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "nozbe_teams",
+      "name": "Nozbe Teams",
+      "brandDomain": "nozbe.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "npm",
+      "name": "Npm",
+      "brandDomain": "npmjs.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "ntfy",
+      "name": "Ntfy",
+      "brandDomain": "ntfy.sh",
+      "hasAsset": true
+    },
+    {
+      "slug": "nusii_proposals",
+      "name": "Nusii proposals",
+      "brandDomain": "nusii.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "nutshell",
+      "name": "Nutshell",
+      "brandDomain": "nutshell.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "ocr_web_service",
+      "name": "OCR Web Service",
+      "brandDomain": "ocrwebservice.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "ocrspace",
+      "name": "OCR.space",
+      "brandDomain": "ocr.space",
+      "hasAsset": true
+    },
+    {
+      "slug": "odoo",
+      "name": "Odoo",
+      "brandDomain": "odoo.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "oksign",
+      "name": "Oksign",
+      "brandDomain": "oksign.be",
+      "hasAsset": true
+    },
+    {
+      "slug": "ollama",
+      "name": "Ollama",
+      "brandDomain": "ollama.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "omnisend",
+      "name": "Omnisend",
+      "brandDomain": "omnisend.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "onedesk",
+      "name": "Onedesk",
+      "brandDomain": "onedesk.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "onesignal_rest_api",
+      "name": "OneSignal REST API",
+      "brandDomain": "onesignal.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "onesignal_user_auth",
+      "name": "OneSignal User Auth",
+      "brandDomain": "onesignal.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "openai",
+      "name": "OpenAI",
+      "brandDomain": "platform.openai.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "opencage",
+      "name": "Opencage",
+      "brandDomain": "opencagedata.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "opengraph_io",
+      "name": "OpenGraph.io",
+      "brandDomain": "opengraph.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "openperplex",
+      "name": "Openperplex",
+      "brandDomain": "openperplex.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "openrouter",
+      "name": "Openrouter",
+      "brandDomain": "openrouter.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "openweather_api",
+      "name": "OpenWeather API",
+      "brandDomain": "openweathermap.org",
+      "hasAsset": true
+    },
+    {
+      "slug": "optimoroute",
+      "name": "OptimoRoute",
+      "brandDomain": "optimoroute.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "outline",
+      "name": "Outline",
+      "brandDomain": "getoutline.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "owl_protocol",
+      "name": "Owl Protocol",
+      "brandDomain": "owlprotocol.xyz",
+      "hasAsset": true
+    },
+    {
+      "slug": "page_x",
+      "name": "Page X",
+      "brandDomain": "pagexcrm.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "paperform",
+      "name": "Paperform",
+      "brandDomain": "paperform.co",
+      "hasAsset": true
+    },
+    {
+      "slug": "paradym",
+      "name": "Paradym",
+      "brandDomain": "paradym.id",
+      "hasAsset": true
+    },
+    {
+      "slug": "parallel",
+      "name": "Parallel",
+      "brandDomain": "parallel.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "parma",
+      "name": "Parma",
+      "brandDomain": "parma.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "parsehub",
+      "name": "Parsehub",
+      "brandDomain": "parsehub.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "parsera",
+      "name": "Parsera",
+      "brandDomain": "parsera.org",
+      "hasAsset": true
+    },
+    {
+      "slug": "parseur",
+      "name": "Parseur",
+      "brandDomain": "parseur.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "parsio_io",
+      "name": "Parsio.io",
+      "brandDomain": "parsio.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "passcreator",
+      "name": "Passcreator",
+      "brandDomain": "passcreator.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "passslot",
+      "name": "Passslot",
+      "brandDomain": "passslot.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "payhere",
+      "name": "Payhere",
+      "brandDomain": "payhere.co",
+      "hasAsset": true
+    },
+    {
+      "slug": "payhip",
+      "name": "Payhip",
+      "brandDomain": "payhip.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "paypal",
+      "name": "Paypal",
+      "brandDomain": "paypal.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "paystack",
+      "name": "Paystack",
+      "brandDomain": "paystack.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "pdf_api_io",
+      "name": "PDF-API.io",
+      "brandDomain": "pdf-api.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "pdf_co",
+      "name": "PDF.co",
+      "brandDomain": "pdf.co",
+      "hasAsset": true
+    },
+    {
+      "slug": "pdf4me",
+      "name": "Pdf4me",
+      "brandDomain": "developer.pdf4me.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "pdfless",
+      "name": "Pdfless",
+      "brandDomain": "pdfless.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "pdfmonkey",
+      "name": "PDFMonkey",
+      "brandDomain": "pdfmonkey.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "penpot",
+      "name": "Penpot",
+      "brandDomain": "penpot.app",
+      "hasAsset": true
+    },
+    {
+      "slug": "perigon",
+      "name": "Perigon",
+      "brandDomain": "perigon.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "persistiq",
+      "name": "Persistiq",
+      "brandDomain": "persistiq.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "persona",
+      "name": "Persona",
+      "brandDomain": "withpersona.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "pexels",
+      "name": "Pexels",
+      "brandDomain": "pexels.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "phantombuster",
+      "name": "PhantomBuster",
+      "brandDomain": "phantombuster.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "piloterr",
+      "name": "Piloterr",
+      "brandDomain": "piloterr.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "pilvio",
+      "name": "Pilvio",
+      "brandDomain": "pilvio.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "pinecone",
+      "name": "Pinecone",
+      "brandDomain": "pinecone.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "pingdom",
+      "name": "Pingdom",
+      "brandDomain": "pingdom.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "pipeline_crm",
+      "name": "Pipeline CRM",
+      "brandDomain": "pipelinecrm.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "placid",
+      "name": "Placid",
+      "brandDomain": "placid.app",
+      "hasAsset": true
+    },
+    {
+      "slug": "plain",
+      "name": "Plain",
+      "brandDomain": "plain.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "planly",
+      "name": "Planly",
+      "brandDomain": "planly.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "planyo_online_booking",
+      "name": "Planyo Online Booking",
+      "brandDomain": "planyo.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "plasmic",
+      "name": "Plasmic",
+      "brandDomain": "plasmic.app",
+      "hasAsset": true
+    },
+    {
+      "slug": "platerecognizer",
+      "name": "Plate Recognizer",
+      "brandDomain": "platerecognizer.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "plausible_analytics",
+      "name": "Plausible Analytics",
+      "brandDomain": "plausible.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "plisio",
+      "name": "Plisio",
+      "brandDomain": "plisio.net",
+      "hasAsset": true
+    },
+    {
+      "slug": "pointagram",
+      "name": "Pointagram",
+      "brandDomain": "pointagram.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "polygon",
+      "name": "Polygon",
+      "brandDomain": "polygon.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "polygon_io",
+      "name": "Polygon.io",
+      "brandDomain": "polygon.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "polymarket_us",
+      "name": "Polymarket US",
+      "brandDomain": "polymarket.us",
+      "hasAsset": false
+    },
+    {
+      "slug": "polymarket",
+      "name": "Polymarket US",
+      "brandDomain": "polymarket.us",
+      "hasAsset": true
+    },
+    {
+      "slug": "poof",
+      "name": "Poof",
+      "brandDomain": "poof.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "postalytics",
+      "name": "Postalytics",
+      "brandDomain": "postalytics.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "postgrid",
+      "name": "Postgrid",
+      "brandDomain": "dashboard.postgrid.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "postgrid_verify",
+      "name": "PostGrid Verify",
+      "brandDomain": "postgrid.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "postiz_mcp",
+      "name": "Postiz",
+      "brandDomain": "postiz.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "postman",
+      "name": "Postman",
+      "brandDomain": "postman.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "postmark",
+      "name": "Postmark",
+      "brandDomain": "postmarkapp.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "prerender",
+      "name": "Prerender",
+      "brandDomain": "prerender.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "printautopilot",
+      "name": "Printautopilot",
+      "brandDomain": "printautopilot.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "prisma",
+      "name": "Prisma",
+      "brandDomain": "console.prisma.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "prismic",
+      "name": "Prismic",
+      "brandDomain": "prismic.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "proabono",
+      "name": "Proabono",
+      "brandDomain": "proabono.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "procfu",
+      "name": "Procfu",
+      "brandDomain": "procfu.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "productlane",
+      "name": "Productlane",
+      "brandDomain": "productlane.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "project_bubble",
+      "name": "Project Bubble",
+      "brandDomain": "proprofsproject.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "promptmate_io",
+      "name": "Promptmate.io",
+      "brandDomain": "promptmate.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "proofly",
+      "name": "Proofly",
+      "brandDomain": "proofly.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "proxiedmail",
+      "name": "Proxiedmail",
+      "brandDomain": "proxiedmail.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "push_by_techulus",
+      "name": "Push by Techulus",
+      "brandDomain": "push.techulus.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "pushbullet",
+      "name": "Pushbullet",
+      "brandDomain": "pushbullet.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "pushover",
+      "name": "Pushover",
+      "brandDomain": "pushover.net",
+      "hasAsset": true
+    },
+    {
+      "slug": "pylon_mcp",
+      "name": "Pylon MCP",
+      "brandDomain": "usepylon.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "quaderno",
+      "name": "Quaderno",
+      "brandDomain": "quaderno.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "quickbooks",
+      "name": "QuickBooks",
+      "brandDomain": "quickbooks.intuit.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "radar",
+      "name": "Radar",
+      "brandDomain": "radar.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "ragic",
+      "name": "Ragic",
+      "brandDomain": "ragic.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "ragie",
+      "name": "Ragie",
+      "brandDomain": "ragie.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "railway",
+      "name": "Railway",
+      "brandDomain": "railway.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "raisely",
+      "name": "Raisely",
+      "brandDomain": "raisely.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "ramp",
+      "name": "Ramp",
+      "brandDomain": "ramp.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "rawg_video_games_database",
+      "name": "RAWG Video Games Database",
+      "brandDomain": "rawg.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "razorpay",
+      "name": "Razorpay",
+      "brandDomain": "razorpay.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "re_amaze",
+      "name": "Re:amaze",
+      "brandDomain": "reamaze.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "realphonevalidation",
+      "name": "Realphonevalidation",
+      "brandDomain": "realphonevalidation.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "recruitee",
+      "name": "Recruitee",
+      "brandDomain": "recruitee.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "redcircle_api",
+      "name": "RedCircle API",
+      "brandDomain": "redcircleapi.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "reddit_ads",
+      "name": "Reddit Ads",
+      "brandDomain": "ads.reddit.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "referralrock",
+      "name": "ReferralRock",
+      "brandDomain": "referralrock.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "refiner",
+      "name": "Refiner",
+      "brandDomain": "refiner.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "remarkety",
+      "name": "Remarkety",
+      "brandDomain": "remarkety.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "remote_retrieval",
+      "name": "Remote Retrieval",
+      "brandDomain": "remoteretrieval.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "remove_bg",
+      "name": "Remove.bg",
+      "brandDomain": "remove.bg",
+      "hasAsset": true
+    },
+    {
+      "slug": "render",
+      "name": "Render",
+      "brandDomain": "render.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "renderform",
+      "name": "Renderform",
+      "brandDomain": "renderform.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "rentman",
+      "name": "Rentman",
+      "brandDomain": "rentman.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "repairshopr",
+      "name": "RepairShopr",
+      "brandDomain": "repairshopr.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "replicate",
+      "name": "Replicate",
+      "brandDomain": "replicate.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "reply",
+      "name": "Reply",
+      "brandDomain": "reply.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "reply_io",
+      "name": "Reply.io",
+      "brandDomain": "reply.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "resend",
+      "name": "Resend",
+      "brandDomain": "resend.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "respond_io",
+      "name": "Respond.io",
+      "brandDomain": "respond.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "retailed",
+      "name": "Retailed",
+      "brandDomain": "retailed.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "retently",
+      "name": "Retently",
+      "brandDomain": "retently.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "rev_ai",
+      "name": "Rev AI",
+      "brandDomain": "rev.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "rev",
+      "name": "Rev AI",
+      "brandDomain": "rev.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "revolt",
+      "name": "Revolt",
+      "brandDomain": "revolt.chat",
+      "hasAsset": true
+    },
+    {
+      "slug": "ritekit",
+      "name": "Ritekit",
+      "brandDomain": "ritekit.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "rize",
+      "name": "Rize",
+      "brandDomain": "rize.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "rkvst",
+      "name": "Rkvst",
+      "brandDomain": "datatrails.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "roam",
+      "name": "Roam",
+      "brandDomain": "ro.am",
+      "hasAsset": true
+    },
+    {
+      "slug": "roboflow",
+      "name": "Roboflow",
+      "brandDomain": "roboflow.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "rocketadmin",
+      "name": "Rocketadmin",
+      "brandDomain": "rocketadmin.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "rollbar",
+      "name": "Rollbar",
+      "brandDomain": "rollbar.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "rootly",
+      "name": "Rootly",
+      "brandDomain": "rootly.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "rosette_text_analytics",
+      "name": "Rosette Text Analytics",
+      "brandDomain": "developer.babelstreet.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "route4me",
+      "name": "Route4me",
+      "brandDomain": "route4me.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "rudderstack_transformation",
+      "name": "RudderStack Transformation",
+      "brandDomain": "rudderstack.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "runpod",
+      "name": "RunPod",
+      "brandDomain": "runpod.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "safetyculture",
+      "name": "SafetyCulture",
+      "brandDomain": "safetyculture.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "salesflare",
+      "name": "Salesflare",
+      "brandDomain": "salesflare.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "salesforce_service_cloud",
+      "name": "Salesforce Service Cloud",
+      "brandDomain": "salesforce.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "salesmate",
+      "name": "Salesmate",
+      "brandDomain": "salesmate.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "sanity",
+      "name": "Sanity",
+      "brandDomain": "sanity.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "sap_successfactors",
+      "name": "SAP SuccessFactors",
+      "brandDomain": "sap.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "satismeter",
+      "name": "Satismeter",
+      "brandDomain": "satismeter.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "saucelabs",
+      "name": "Saucelabs",
+      "brandDomain": "saucelabs.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "scale_ai",
+      "name": "Scale ai",
+      "brandDomain": "scale.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "scheduleonce",
+      "name": "Scheduleonce",
+      "brandDomain": "oncehub.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "scrape_do",
+      "name": "Scrape Do",
+      "brandDomain": "scrape.do",
+      "hasAsset": true
+    },
+    {
+      "slug": "scrapegraph_ai",
+      "name": "Scrapegraph Ai",
+      "brandDomain": "scrapegraphai.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "scrapfly",
+      "name": "Scrapfly",
+      "brandDomain": "scrapfly.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "scrapingant",
+      "name": "Scrapingant",
+      "brandDomain": "scrapingant.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "scrapingbee",
+      "name": "Scrapingbee",
+      "brandDomain": "scrapingbee.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "screenshot_fyi",
+      "name": "Screenshot.fyi",
+      "brandDomain": "screenshot.fyi",
+      "hasAsset": true
+    },
+    {
+      "slug": "search_api",
+      "name": "Search api",
+      "brandDomain": "searchapi.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "seat_geek",
+      "name": "Seat Geek",
+      "brandDomain": "seatgeek.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "securitytrails",
+      "name": "Securitytrails",
+      "brandDomain": "securitytrails.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "segment",
+      "name": "Segment",
+      "brandDomain": "segment.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "segmetrics",
+      "name": "Segmetrics",
+      "brandDomain": "segmetrics.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "sendbird",
+      "name": "Sendbird",
+      "brandDomain": "sendbird.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "sendbird_ai_chabot",
+      "name": "Sendbird AI Chatbot",
+      "brandDomain": "sendbird.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "sender",
+      "name": "Sender",
+      "brandDomain": "sender.net",
+      "hasAsset": true
+    },
+    {
+      "slug": "sendfox",
+      "name": "Sendfox",
+      "brandDomain": "sendfox.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "sendlane",
+      "name": "Sendlane",
+      "brandDomain": "sendlane.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "sendloop",
+      "name": "Sendloop",
+      "brandDomain": "sendloop.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "sendspark",
+      "name": "Sendspark",
+      "brandDomain": "sendspark.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "sensibo",
+      "name": "Sensibo",
+      "brandDomain": "home.sensibo.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "seqera",
+      "name": "Seqera",
+      "brandDomain": "seqera.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "serpdog",
+      "name": "Serpdog",
+      "brandDomain": "serpdog.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "serphouse",
+      "name": "Serphouse",
+      "brandDomain": "serphouse.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "serply",
+      "name": "Serply",
+      "brandDomain": "serply.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "serveravatar",
+      "name": "Serveravatar",
+      "brandDomain": "serveravatar.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "sevdesk",
+      "name": "Sevdesk",
+      "brandDomain": "sevdesk.de",
+      "hasAsset": true
+    },
+    {
+      "slug": "sharepoint_graph",
+      "name": "SharePoint Graph",
+      "brandDomain": "microsoft.com",
+      "hasAsset": false
+    },
+    {
+      "slug": "shipday",
+      "name": "Shipday",
+      "brandDomain": "shipday.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "shipengine",
+      "name": "Shipengine",
+      "brandDomain": "shipengine.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "shippo",
+      "name": "Shippo",
+      "brandDomain": "goshippo.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "short_io",
+      "name": "Short Io",
+      "brandDomain": "short.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "short_menu",
+      "name": "Short Menu",
+      "brandDomain": "shortmenu.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "shorten_rest",
+      "name": "Shorten.REST",
+      "brandDomain": "shorten.rest",
+      "hasAsset": true
+    },
+    {
+      "slug": "shortpixel",
+      "name": "Shortpixel",
+      "brandDomain": "shortpixel.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "shotstack",
+      "name": "Shotstack",
+      "brandDomain": "shotstack.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "sidetracker",
+      "name": "Sidetracker",
+      "brandDomain": "sidetracker.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "signaturely",
+      "name": "Signaturely",
+      "brandDomain": "signaturely.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "signpath",
+      "name": "Signpath",
+      "brandDomain": "signpath.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "signwell",
+      "name": "Signwell",
+      "brandDomain": "signwell.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "similarweb_digitalrank_api",
+      "name": "SimilarWeb Digital Rank API",
+      "brandDomain": "similarweb.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "simla_com",
+      "name": "Simla.com",
+      "brandDomain": "simla.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "simple_analytics",
+      "name": "Simple Analytics",
+      "brandDomain": "simpleanalytics.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "simplekpi",
+      "name": "Simplekpi",
+      "brandDomain": "simplekpi.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "simplero",
+      "name": "Simplero",
+      "brandDomain": "simplero.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "sitespeakai",
+      "name": "Sitespeakai",
+      "brandDomain": "sitespeak.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "skyfire",
+      "name": "Skyfire",
+      "brandDomain": "skyfire.xyz",
+      "hasAsset": true
+    },
+    {
+      "slug": "slite",
+      "name": "Slite",
+      "brandDomain": "slite.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "smartproxy",
+      "name": "Smartproxy",
+      "brandDomain": "decodo.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "sms_alert",
+      "name": "SMS Alert",
+      "brandDomain": "smsalert.co.in",
+      "hasAsset": true
+    },
+    {
+      "slug": "smtp2go",
+      "name": "Smtp2go",
+      "brandDomain": "smtp2go.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "snapchat",
+      "name": "Snapchat",
+      "brandDomain": "snapchat.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "snowflake_basic",
+      "name": "Snowflake Basic",
+      "brandDomain": "snowflake.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "softr",
+      "name": "Softr",
+      "brandDomain": "softr.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "solcast",
+      "name": "Solcast",
+      "brandDomain": "solcast.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "soundcloud",
+      "name": "SoundCloud",
+      "brandDomain": "soundcloud.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "sourcegraph",
+      "name": "Sourcegraph",
+      "brandDomain": "sourcegraph.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "specific",
+      "name": "Specific",
+      "brandDomain": "specific.app",
+      "hasAsset": true
+    },
+    {
+      "slug": "splitwise",
+      "name": "Splitwise",
+      "brandDomain": "splitwise.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "spoki",
+      "name": "Spoki",
+      "brandDomain": "spoki.it",
+      "hasAsset": true
+    },
+    {
+      "slug": "spondyr",
+      "name": "Spondyr",
+      "brandDomain": "spondyr.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "spotify",
+      "name": "Spotify",
+      "brandDomain": "spotify.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "spotlightr",
+      "name": "Spotlightr",
+      "brandDomain": "spotlightr.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "sslmate_cert_spotter_api",
+      "name": "SSLMate Cert Spotter API",
+      "brandDomain": "sslmate.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "stack_ai",
+      "name": "Stack Ai",
+      "brandDomain": "stack-ai.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "stannp",
+      "name": "Stannp",
+      "brandDomain": "stannp.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "starton",
+      "name": "Starton",
+      "brandDomain": "starton.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "statuscake",
+      "name": "Statuscake",
+      "brandDomain": "statuscake.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "storeganise",
+      "name": "Storeganise",
+      "brandDomain": "storeganise.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "storerocket",
+      "name": "Storerocket",
+      "brandDomain": "storerocket.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "stormboard",
+      "name": "Stormboard",
+      "brandDomain": "stormboard.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "stormglass_io",
+      "name": "Stormglass Io",
+      "brandDomain": "stormglass.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "storyblok",
+      "name": "Storyblok",
+      "brandDomain": "storyblok.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "strava",
+      "name": "Strava",
+      "brandDomain": "strava.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "streamtime",
+      "name": "Streamtime",
+      "brandDomain": "streamtime.net",
+      "hasAsset": true
+    },
+    {
+      "slug": "studio_by_ai21_labs",
+      "name": "Studio By Ai21 Labs",
+      "brandDomain": "ai21.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "suitedash",
+      "name": "Suitedash",
+      "brandDomain": "suitedash.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "supadata",
+      "name": "Supadata",
+      "brandDomain": "supadata.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "superchat",
+      "name": "Superchat",
+      "brandDomain": "superchat.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "supersaas",
+      "name": "Supersaas",
+      "brandDomain": "supersaas.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "supportbee",
+      "name": "Supportbee",
+      "brandDomain": "supportbee.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "supportivekoala",
+      "name": "Supportivekoala",
+      "brandDomain": "supportivekoala.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "svix",
+      "name": "Svix",
+      "brandDomain": "svix.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "swaggerhub",
+      "name": "Swaggerhub",
+      "brandDomain": "swagger.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "swarmsyncai",
+      "name": "Swarmsyncai",
+      "brandDomain": "swarmsync.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "sympla",
+      "name": "Sympla",
+      "brandDomain": "sympla.com.br",
+      "hasAsset": true
+    },
+    {
+      "slug": "synthflow_ai",
+      "name": "Synthflow AI",
+      "brandDomain": "synthflow.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "taggun",
+      "name": "Taggun",
+      "brandDomain": "taggun.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "talenthr",
+      "name": "Talenthr",
+      "brandDomain": "talenthr.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "tally",
+      "name": "Tally",
+      "brandDomain": "tally.so",
+      "hasAsset": true
+    },
+    {
+      "slug": "tapfiliate",
+      "name": "Tapfiliate",
+      "brandDomain": "tapfiliate.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "tave",
+      "name": "Tave",
+      "brandDomain": "tave.app",
+      "hasAsset": true
+    },
+    {
+      "slug": "tavily_mcp",
+      "name": "Tavily MCP",
+      "brandDomain": "tavily.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "taxjar",
+      "name": "Taxjar",
+      "brandDomain": "taxjar.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "teamcamp",
+      "name": "Teamcamp",
+      "brandDomain": "teamcamp.app",
+      "hasAsset": true
+    },
+    {
+      "slug": "telegram",
+      "name": "Telegram",
+      "brandDomain": "telegram.org",
+      "hasAsset": true
+    },
+    {
+      "slug": "telnyx",
+      "name": "Telnyx",
+      "brandDomain": "telnyx.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "teltel",
+      "name": "Teltel",
+      "brandDomain": "teltel.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "templated",
+      "name": "Templated",
+      "brandDomain": "templated.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "test_app",
+      "name": "Test app",
+      "brandDomain": "composio.dev",
+      "hasAsset": false
+    },
+    {
+      "slug": "textcortex",
+      "name": "Textcortex",
+      "brandDomain": "textcortex.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "textit",
+      "name": "Textit",
+      "brandDomain": "textit.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "thanks_io",
+      "name": "Thanks.io",
+      "brandDomain": "thanks.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "the_odds_api",
+      "name": "The Odds API",
+      "brandDomain": "the-odds-api.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "ticketmaster",
+      "name": "Ticketmaster",
+      "brandDomain": "developer.ticketmaster.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "ticktick",
+      "name": "Ticktick",
+      "brandDomain": "ticktick.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "tidy",
+      "name": "Tidy",
+      "brandDomain": "tidy.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "tiktok",
+      "name": "Tiktok",
+      "brandDomain": "tiktok.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "timelinesai",
+      "name": "TimelinesAI",
+      "brandDomain": "timelines.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "timelink",
+      "name": "Timelink",
+      "brandDomain": "timelink.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "tinyfish_mcp",
+      "name": "TinyFish MCP",
+      "brandDomain": "agent.tinyfish.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "tldv",
+      "name": "Tldv",
+      "brandDomain": "tldv.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "toggl",
+      "name": "Toggl",
+      "brandDomain": "toggl.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "token_metrics",
+      "name": "Token Metrics",
+      "brandDomain": "tokenmetrics.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "tomba",
+      "name": "Tomba",
+      "brandDomain": "tomba.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "tomtom",
+      "name": "Tomtom",
+      "brandDomain": "developer.tomtom.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "tpscheck",
+      "name": "Tpscheck",
+      "brandDomain": "tpscheck.uk",
+      "hasAsset": true
+    },
+    {
+      "slug": "triggercmd",
+      "name": "Triggercmd",
+      "brandDomain": "triggercmd.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "tripadvisor",
+      "name": "Tripadvisor",
+      "brandDomain": "tripadvisor.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "tripadvisor_content_api",
+      "name": "TripAdvisor Content API",
+      "brandDomain": "tripadvisor.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "truvera",
+      "name": "Truvera",
+      "brandDomain": "truvera.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "turbot_pipes",
+      "name": "Turbot Pipes",
+      "brandDomain": "pipes.turbot.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "turso",
+      "name": "Turso",
+      "brandDomain": "turso.tech",
+      "hasAsset": true
+    },
+    {
+      "slug": "twelve_data",
+      "name": "Twelve Data",
+      "brandDomain": "twelvedata.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "twocaptcha",
+      "name": "Twocaptcha",
+      "brandDomain": "2captcha.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "typeform",
+      "name": "Typeform",
+      "brandDomain": "typeform.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "typless",
+      "name": "Typless",
+      "brandDomain": "typless.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "u301",
+      "name": "U301",
+      "brandDomain": "u301.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "unione",
+      "name": "Unione",
+      "brandDomain": "unione.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "unisender",
+      "name": "Unisender",
+      "brandDomain": "unisender.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "uniswap_api",
+      "name": "Uniswap Api",
+      "brandDomain": "uniswap.org",
+      "hasAsset": true
+    },
+    {
+      "slug": "updown_io",
+      "name": "Updown.io",
+      "brandDomain": "updown.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "uploadcare",
+      "name": "Uploadcare",
+      "brandDomain": "uploadcare.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "uptimerobot",
+      "name": "Uptimerobot",
+      "brandDomain": "uptimerobot.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "userflow",
+      "name": "Userflow",
+      "brandDomain": "userflow.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "userlist",
+      "name": "Userlist",
+      "brandDomain": "userlist.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "v0",
+      "name": "V0",
+      "brandDomain": "v0.dev",
+      "hasAsset": true
+    },
+    {
+      "slug": "vapi",
+      "name": "Vapi",
+      "brandDomain": "vapi.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "vectorshift",
+      "name": "Vectorshift",
+      "brandDomain": "vectorshift.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "veo",
+      "name": "Veo",
+      "brandDomain": "ai.google.dev",
+      "hasAsset": true
+    },
+    {
+      "slug": "vercel",
+      "name": "Vercel",
+      "brandDomain": "vercel.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "verifiedemail",
+      "name": "Verifiedemail",
+      "brandDomain": "verified.email",
+      "hasAsset": true
+    },
+    {
+      "slug": "veriphone",
+      "name": "Veriphone",
+      "brandDomain": "veriphone.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "vestaboard",
+      "name": "Vestaboard",
+      "brandDomain": "vestaboard.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "virustotal",
+      "name": "Virustotal",
+      "brandDomain": "virustotal.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "wachete",
+      "name": "Wachete",
+      "brandDomain": "wachete.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "waiverfile",
+      "name": "Waiverfile",
+      "brandDomain": "waiverfile.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "wati",
+      "name": "Wati",
+      "brandDomain": "wati.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "webscraper_io",
+      "name": "Webscraper io",
+      "brandDomain": "webscraper.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "webscraping_ai",
+      "name": "WebScraping.AI",
+      "brandDomain": "webscraping.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "webvizio",
+      "name": "Webvizio",
+      "brandDomain": "webvizio.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "whautomate",
+      "name": "Whautomate",
+      "brandDomain": "whautomate.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "whoisfreaks",
+      "name": "Whoisfreaks",
+      "brandDomain": "whoisfreaks.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "whop",
+      "name": "Whop",
+      "brandDomain": "whop.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "winston_ai",
+      "name": "Winston AI",
+      "brandDomain": "dev.gowinston.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "wisepops",
+      "name": "Wisepops",
+      "brandDomain": "wisepops.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "wit_ai",
+      "name": "Wit.ai",
+      "brandDomain": "wit.ai",
+      "hasAsset": true
+    },
+    {
+      "slug": "wix",
+      "name": "Wix",
+      "brandDomain": "wix.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "wix_mcp",
+      "name": "Wix MCP",
+      "brandDomain": "wix.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "wiza",
+      "name": "Wiza",
+      "brandDomain": "wiza.co",
+      "hasAsset": true
+    },
+    {
+      "slug": "wolfram_alpha_api",
+      "name": "Wolfram Alpha Api",
+      "brandDomain": "developer.wolframalpha.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "woodpecker_co",
+      "name": "Woodpecker Co",
+      "brandDomain": "woodpecker.co",
+      "hasAsset": true
+    },
+    {
+      "slug": "workable",
+      "name": "Workable",
+      "brandDomain": "workable.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "workday",
+      "name": "Workday",
+      "brandDomain": "workday.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "worksnaps",
+      "name": "Worksnaps",
+      "brandDomain": "worksnaps.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "world_news_api",
+      "name": "World news api",
+      "brandDomain": "worldnewsapi.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "writer",
+      "name": "Writer",
+      "brandDomain": "writer.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "xata",
+      "name": "Xata",
+      "brandDomain": "xata.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "y_gy",
+      "name": "Y gy",
+      "brandDomain": "y.gy",
+      "hasAsset": true
+    },
+    {
+      "slug": "yelp",
+      "name": "Yelp",
+      "brandDomain": "yelp.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "zep",
+      "name": "Zep",
+      "brandDomain": "getzep.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "zeplin",
+      "name": "Zeplin",
+      "brandDomain": "zeplin.io",
+      "hasAsset": true
+    },
+    {
+      "slug": "zerobounce",
+      "name": "Zerobounce",
+      "brandDomain": "zerobounce.net",
+      "hasAsset": true
+    },
+    {
+      "slug": "zixflow",
+      "name": "Zixflow",
+      "brandDomain": "zixflow.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "zulip",
+      "name": "Zulip",
+      "brandDomain": "zulip.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "zylvie",
+      "name": "Zylvie",
+      "brandDomain": "zylvie.com",
+      "hasAsset": true
+    },
+    {
+      "slug": "zyte_api",
+      "name": "Zyte Api",
+      "brandDomain": "zyte.com",
+      "hasAsset": true
+    }
+  ]
+}

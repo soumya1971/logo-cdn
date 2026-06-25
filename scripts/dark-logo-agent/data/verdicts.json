@@ -1,0 +1,851 @@
+{
+  "perplexityai": {
+    "slug": "perplexityai",
+    "candidates": [
+      "perplexityai__other.svg"
+    ],
+    "verdict": "keep_light",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "keep_light": 3
+    },
+    "reasons": [
+      "The current teal Perplexity icon is clearly legible on the dark background and matches the brand mark. The candidate is a wordmark, a different composition than the current icon.",
+      "The current teal Perplexity icon is clearly legible on the dark background, and the candidate is a wordmark rather than an icon, so it's a different composition.",
+      "The current teal Perplexity icon is clearly legible on the dark background and is an icon mark, whereas the candidate is a wordmark with a different composition."
+    ]
+  },
+  "exa": {
+    "slug": "exa",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "peopledatalabs": {
+    "slug": "peopledatalabs",
+    "candidates": [
+      "peopledatalabs__logo.svg"
+    ],
+    "verdict": "keep_light",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "keep_light": 3
+    },
+    "reasons": [
+      "The current purple brain/network icon is a colorful gradient mark that is clearly legible on the dark background, and the candidate is a wordmark (different composition).",
+      "The current asset is a purple gradient brain network icon that is clearly legible on the dark background. The candidate is a white wordmark, a different composition, so we keep the icon.",
+      "The current asset is a purple gradient brain icon that is clearly legible on the dark background, and the candidate is a wordmark rather than the same icon composition."
+    ]
+  },
+  "linkedin": {
+    "slug": "linkedin",
+    "candidates": [
+      "linkedin__logo.svg"
+    ],
+    "verdict": "keep_light",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "keep_light": 3
+    },
+    "reasons": [
+      "The current LinkedIn icon is the blue brand mark which is clearly legible on the dark background; the candidate is a white wordmark, a different composition.",
+      "The current LinkedIn icon is the blue brand mark, which is fully legible on the dark background. The candidate is a wordmark, a different composition from the current icon.",
+      "The current LinkedIn icon uses the brand blue with white lettering, which is fully legible on the dark background. The candidate is a white wordmark, a different composition than the current icon."
+    ]
+  },
+  "dropbox": {
+    "slug": "dropbox",
+    "candidates": [
+      "dropbox__logo.svg",
+      "dropbox__symbol.svg"
+    ],
+    "verdict": "keep_light",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "keep_light": 3
+    },
+    "reasons": [
+      "The current asset is the blue Dropbox icon, which is clearly legible and recognizable on the dark background, so no replacement is needed.",
+      "The current Dropbox icon is the recognizable blue mark, which is clearly legible on the dark background and matches the icon composition, so no replacement is needed.",
+      "The current asset is the blue Dropbox icon, which is clearly legible and recognizable on the dark background, so no replacement is needed."
+    ]
+  },
+  "listennotes": {
+    "slug": "listennotes",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "bolna": {
+    "slug": "bolna",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "dropbox_sign": {
+    "slug": "dropbox_sign",
+    "candidates": [
+      "dropbox_sign__logo.svg",
+      "dropbox_sign__symbol.svg"
+    ],
+    "verdict": "use_candidate",
+    "chosen_candidate_file": "dropbox_sign__symbol.svg",
+    "unanimous": false,
+    "needs_review": true,
+    "vote_tally": {
+      "use_candidate:dropbox_sign__symbol.svg": 1,
+      "needs_manual": 1,
+      "keep_light": 1
+    },
+    "reasons": [
+      "The current mark has dark-gray segments that blend into the near-black background, leaving only half the icon visible and making it broken on dark. The symbol candidate is the correct brand, fully legible, and the same icon-only composition.",
+      "The current Dropbox Sign mark has dark/near-black portions that vanish on the dark background, leaving only the blue half visible and making the mark look incomplete. Neither candidate matches: the logo.svg is a wordmark (wrong composition) and the symbol.svg is the standard Dropbox box mark, not the Dropbox Sign icon.",
+      "The current mark's bright blue portions are clearly visible and recognizable as Dropbox on the dark background; the candidates are either a wordmark (wrong composition) or a different solid-white symbol, so no replacement is warranted."
+    ]
+  },
+  "screenshotone": {
+    "slug": "screenshotone",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "ynab": {
+    "slug": "ynab",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "aryn": {
+    "slug": "aryn",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "backendless": {
+    "slug": "backendless",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "bigmailer": {
+    "slug": "bigmailer",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "breathehr": {
+    "slug": "breathehr",
+    "candidates": [
+      "breathehr__logo.svg"
+    ],
+    "verdict": "keep_light",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "keep_light": 3
+    },
+    "reasons": [
+      "The current asset is a colorful multi-tone cloud icon that is clearly legible on the dark background, and the candidate is a wordmark which is a different composition.",
+      "The current colorful cloud icon is clearly legible on the dark background, and the candidate is a full wordmark with different composition, so the current icon should be kept.",
+      "The current asset is a colorful teal/blue cloud icon that is clearly legible on the dark background, while the candidate is a full wordmark with different composition."
+    ]
+  },
+  "canny": {
+    "slug": "canny",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "corrently": {
+    "slug": "corrently",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "cults": {
+    "slug": "cults",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "currencyscoop": {
+    "slug": "currencyscoop",
+    "candidates": [
+      "currencyscoop__logo.svg"
+    ],
+    "verdict": "use_candidate",
+    "chosen_candidate_file": "currencyscoop__logo.svg",
+    "unanimous": true,
+    "needs_review": true,
+    "vote_tally": {
+      "use_candidate:currencyscoop__logo.svg": 3
+    },
+    "reasons": [
+      "The current asset is a near-black mark and wordmark that is barely visible on the dark background, while the candidate is the same brand and composition rendered in legible white.",
+      "The current asset is a near-black mark and wordmark that is barely visible on the dark background, while the candidate is the same brand and composition rendered in white, clearly legible on dark.",
+      "The current asset is a dark near-black mark and wordmark that is barely visible on the dark background, while the candidate is the same brand and composition rendered in white, fully legible on dark."
+    ]
+  },
+  "docsumo": {
+    "slug": "docsumo",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "dotsimple": {
+    "slug": "dotsimple",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "emailoctopus": {
+    "slug": "emailoctopus",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "extracta_ai": {
+    "slug": "extracta_ai",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "finerworks": {
+    "slug": "finerworks",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "fixer": {
+    "slug": "fixer",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "fixer_io": {
+    "slug": "fixer_io",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "gan_ai": {
+    "slug": "gan_ai",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "genderapi_io": {
+    "slug": "genderapi_io",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "geoapify": {
+    "slug": "geoapify",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "hostinger": {
+    "slug": "hostinger",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "influxdb_cloud": {
+    "slug": "influxdb_cloud",
+    "candidates": [
+      "influxdb_cloud__logo.svg",
+      "influxdb_cloud__symbol.svg"
+    ],
+    "verdict": "keep_light",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "keep_light": 3
+    },
+    "reasons": [
+      "The current asset is a colorful purple/magenta gradient polyhedron mark that is clearly legible and recognizable on the dark background, so it should be kept rather than replaced with a flat white candidate.",
+      "The current asset is a colorful purple/magenta gradient 3D polyhedron mark that is clearly legible and recognizable on the dark background, so no replacement is needed.",
+      "The current asset is a vibrant purple/magenta gradient polyhedron mark that is clearly legible and recognizable on the dark background, so it should be kept rather than replaced with a flat white candidate."
+    ]
+  },
+  "knack": {
+    "slug": "knack",
+    "candidates": [
+      "knack__logo.svg",
+      "knack__symbol.svg",
+      "knack__other.svg"
+    ],
+    "verdict": "keep_light",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "keep_light": 3
+    },
+    "reasons": [
+      "The current magenta asterisk mark is colorful and clearly legible on the dark background, so no replacement is needed.",
+      "The current asset is a magenta asterisk icon that is clearly legible on the dark background. The candidates are either wordmarks or a white symbol, but the colorful mark is recognizable and fine as-is.",
+      "The current magenta asterisk mark is a recognizable, colorful icon that is clearly legible on the dark background, so it should be kept rather than replaced with a flat white candidate."
+    ]
+  },
+  "lusha": {
+    "slug": "lusha",
+    "candidates": [
+      "lusha__logo.svg",
+      "lusha__symbol.svg"
+    ],
+    "verdict": "keep_light",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "keep_light": 3
+    },
+    "reasons": [
+      "The current purple Lusha symbol is a colorful mark that is clearly legible and recognizable on the dark background, so no replacement is needed.",
+      "The current purple Lusha icon is a colorful, recognizable mark that is clearly legible on the dark background, so no replacement is needed.",
+      "The current purple Lusha icon is colorful, recognizable, and clearly legible on the dark background, so no replacement is needed."
+    ]
+  },
+  "mailercloud": {
+    "slug": "mailercloud",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "mails_so": {
+    "slug": "mails_so",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "metaphor": {
+    "slug": "metaphor",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "moneybird": {
+    "slug": "moneybird",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "msg91": {
+    "slug": "msg91",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "neo4j": {
+    "slug": "neo4j",
+    "candidates": [
+      "neo4j__logo.svg"
+    ],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "The current icon's dark navy 'n' arc is nearly invisible on the dark background, making it partially broken, but the only candidate is a full wordmark rather than the matching icon composition, so it cannot be used as a drop-in replacement.",
+      "The current icon's dark navy 'n' arch is nearly invisible on the dark background, making the mark partly illegible. The only candidate is a full wordmark (icon + 'neo4j' text), which differs in composition from the current icon-only asset, so no qualifying replacement exists.",
+      "The current icon's dark navy 'n' arc is nearly invisible on the dark background, making it partially broken. The only candidate is a full wordmark, which is a different composition from the current icon-only mark, so it doesn't qualify."
+    ]
+  },
+  "niftyimages": {
+    "slug": "niftyimages",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "openrouter": {
+    "slug": "openrouter",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "phantombuster": {
+    "slug": "phantombuster",
+    "candidates": [
+      "phantombuster__logo.svg"
+    ],
+    "verdict": "use_candidate",
+    "chosen_candidate_file": "phantombuster__logo.svg",
+    "unanimous": true,
+    "needs_review": true,
+    "vote_tally": {
+      "use_candidate:phantombuster__logo.svg": 3
+    },
+    "reasons": [
+      "The current dark ghost mark is nearly invisible on the dark background, while the candidate is the same brand and icon composition rendered in white, fully legible on dark.",
+      "The current dark ghost mark is nearly invisible against the near-black background, while the candidate is the same ghost icon in white, fully legible and matching composition.",
+      "The current dark ghost mark nearly disappears against the dark background, while the candidate is the same ghost icon rendered in white, clearly legible and matching the composition."
+    ]
+  },
+  "pilvio": {
+    "slug": "pilvio",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "pipeline_crm": {
+    "slug": "pipeline_crm",
+    "candidates": [
+      "pipeline_crm__logo.svg"
+    ],
+    "verdict": "keep_light",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "keep_light": 3
+    },
+    "reasons": [
+      "The current blue icon is a colorful, recognizable mark that is clearly legible on the dark background. The candidate adds a wordmark and changes composition, so keeping the light asset is preferred.",
+      "The current blue icon mark is clearly legible and recognizable on the dark background, and the candidate is a wordmark composition rather than the icon-only current asset.",
+      "The current blue swirl icon is clearly visible and recognizable on the dark background, and the candidate adds a wordmark which changes the composition from an icon-only mark."
+    ]
+  },
+  "pylon_mcp": {
+    "slug": "pylon_mcp",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "raisely": {
+    "slug": "raisely",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "remarkety": {
+    "slug": "remarkety",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "retently": {
+    "slug": "retently",
+    "candidates": [
+      "retently__logo.svg"
+    ],
+    "verdict": "keep_light",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "keep_light": 3
+    },
+    "reasons": [
+      "The current blue Retently icon is clearly legible on the dark background; the candidate adds a wordmark, changing the composition, so no replacement is needed.",
+      "The current blue icon mark is clearly legible on the dark background, and the candidate adds a wordmark (different composition), so the current asset should be kept.",
+      "The current blue Retently icon is clearly legible on the dark background, and the candidate adds a wordmark (different composition)."
+    ]
+  },
+  "ritekit": {
+    "slug": "ritekit",
+    "candidates": [
+      "ritekit__logo.svg",
+      "ritekit__symbol.svg"
+    ],
+    "verdict": "keep_light",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "keep_light": 3
+    },
+    "reasons": [
+      "The current pink/magenta hexagonal mark is clearly legible and recognizable on the dark background, so no replacement is needed.",
+      "The current pink/magenta hexagonal mark is clearly legible and recognizable on the dark background, so there is no need to replace it with a flat white candidate.",
+      "The current magenta hexagonal mark is colorful, recognizable, and clearly legible on the dark background, so it should be kept."
+    ]
+  },
+  "salesflare": {
+    "slug": "salesflare",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "sap_successfactors": {
+    "slug": "sap_successfactors",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "sendspark": {
+    "slug": "sendspark",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "sms_alert": {
+    "slug": "sms_alert",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "starton": {
+    "slug": "starton",
+    "candidates": [
+      "starton__logo.svg"
+    ],
+    "verdict": "keep_light",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "keep_light": 3
+    },
+    "reasons": [
+      "The current blue icon mark is colorful and clearly legible on the dark background, and the candidate is a wrong-brand wordmark that doesn't match the icon composition.",
+      "The current asset is a bright blue icon mark that is clearly legible on the dark background. The candidate is a wordmark (icon plus 'STARTON' text), a different composition, so it should not replace an icon-only mark.",
+      "The current asset is a colorful blue mark that is clearly legible on the dark background, so no replacement is needed. The candidate is also a different composition (full wordmark vs. icon)."
+    ]
+  },
+  "timelinesai": {
+    "slug": "timelinesai",
+    "candidates": [],
+    "verdict": "needs_manual",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "needs_manual": 3
+    },
+    "reasons": [
+      "broken on dark; no Brandfetch candidate to evaluate"
+    ]
+  },
+  "tomtom": {
+    "slug": "tomtom",
+    "candidates": [
+      "tomtom__logo.svg",
+      "tomtom__symbol.svg",
+      "tomtom__other.svg"
+    ],
+    "verdict": "keep_light",
+    "chosen_candidate_file": "",
+    "unanimous": true,
+    "needs_review": false,
+    "vote_tally": {
+      "keep_light": 3
+    },
+    "reasons": [
+      "The current red tomtom location pin icon is clearly legible and visually correct on the dark background, so no replacement is needed.",
+      "The current asset is a red TomTom pin icon that is clearly legible and recognizable on the dark background, so no replacement is needed.",
+      "The current red tomtom pin icon is highly visible and recognizable on the dark background, so no replacement is needed."
+    ]
+  }
+}
